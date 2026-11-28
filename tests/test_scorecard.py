@@ -118,17 +118,21 @@ def test_report_builds_from_a_run():
     assert "One source of product truth" in page and "<script>" in page
 
 
-def test_landing_page_shows_setup_and_links_to_the_report():
+def test_app_replays_a_run_and_links_to_the_report():
+    import json
     from datetime import datetime, timezone
 
-    from scanner.report import build_landing
+    from scanner.app import app_data, build_app
     from scanner.scan import scorecard as make_scorecard
 
     brand, results, _ = run_mock(repeats=2)
     run = {"id": "mock", "brand": brand.brand, "created_at": datetime(2026, 11, 28, tzinfo=timezone.utc).isoformat(),
            "repeats": 2, "scorecard": make_scorecard(brand, results), "results": [r.model_dump() for r in results]}
-    page = build_landing("brompton", run, run, "report/brompton-report.html")
-    assert "Replay Brompton scan" in page and "28 November 2026" in page
-    assert 'href="report/brompton-report.html#summary"' in page and 'href="report/brompton-report.html"' in page
-    assert f"{2 * len(results)} answers" in page and 'id="done" hidden' in page
-    assert "/ai-visibility-scan/" not in page  # links stay project-relative
+    data = app_data("brompton", run, run, None, None, "report/brompton-report.html")
+    assert data["date"] == "28 November 2026" and data["answers"] == {"search": len(results), "memory": len(results)}
+    assert len(data["questions"]) == len(brand.questions) and data["domain"] == "brompton.com"
+    # Per-question counts add back up to the run's own totals.
+    assert sum(c["n"] for q in data["questions"] for c in q["m"]["search"].values()) == len(results)
+    page = build_app("brompton", run, run, None, None, "report/brompton-report.html")
+    assert 'id="s-start"' in page and 'id="s-scan"' in page and 'id="s-insights"' in page
+    assert "/ai-visibility-scan/" not in page and "report/brompton-report.html" in page

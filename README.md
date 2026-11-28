@@ -11,9 +11,9 @@ The example brand is Brompton. The prototype isn't affiliated with Brompton.
 
 ## See the result (no keys needed)
 
-**Start here:** https://princeede.github.io/ai-visibility-scan/ shows the scan setup, replays the saved Brompton scan from 28 November 2026 (720 answers, no sign-in or API keys), and opens the report.
+**Start here:** https://princeede.github.io/ai-visibility-scan/ is a small app: pick the assistants, press Scan, watch it replay the saved Brompton scan from 28 November 2026 (720 answers, no sign-in or API keys), then step through the findings and the fix plan.
 
-The report itself: https://princeede.github.io/ai-visibility-scan/report/brompton-report.html, or open [report/brompton-report.html](report/brompton-report.html) locally. Both pages are static files built from the saved runs in `runs/` by `uv run brand-report`.
+The full report, with the evidence behind every finding: https://princeede.github.io/ai-visibility-scan/report/brompton-report.html, or open [report/brompton-report.html](report/brompton-report.html) locally. Both pages are static files built from the saved runs in `runs/` by `uv run brand-report` (the app is `scanner/app.py`). The app adds up per-question, per-assistant counts in the browser, so toggling an assistant or the mode changes the numbers honestly.
 
 ## Run it
 

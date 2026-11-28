@@ -370,87 +370,9 @@ def build(slug: str, search: dict, memory: dict | None, ex_search: dict | None, 
 <script>{JS}</script></body></html>"""
 
 
-LANDING_CSS = """
-.btn{display:inline-block;font:600 16px Inter,Arial,sans-serif;padding:12px 22px;border-radius:999px;text-decoration:none;cursor:pointer;border:1px solid var(--ink)}
-.btn.primary{background:var(--ink);color:#fff}.btn.primary:hover{background:#2C3850}
-.btn.secondary{background:#fff;color:var(--ink);border-color:var(--line)}.btn.secondary:hover{border-color:var(--dept)}
-.btn:focus-visible{outline:3px solid var(--dept);outline-offset:2px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:14px}
-.cfg .card p.v{font-family:'Space Grotesk',Arial,sans-serif;font-size:22px;font-weight:700;margin:4px 0 2px}
-#done h3:focus{outline:none}
-@media (max-width:600px){header,main,footer{padding-left:20px;padding-right:20px}.g3{grid-template-columns:1fr}.btn{width:100%;text-align:center}}
-"""
-
-
 def long_date(iso: str) -> str:
     d = date.fromisoformat(iso[:10])
     return f"{d.day} {d.strftime('%B %Y')}"
-
-
-def build_landing(slug: str, search: dict, memory: dict | None, report_href: str) -> str:
-    """The reviewer's entry page: the scan setup at a glance, a replay of the saved run, and the way into the report.
-    Every figure comes from the brand file and the run files."""
-    cfg = yaml.safe_load((BRANDS_DIR / f"{slug}.yaml").read_text())
-    brand, market = cfg["brand"], cfg.get("market", "")
-    questions = {r["question"]["q"]: r["question"]["stage"] for r in search["results"]}
-    per_stage = Counter(questions.values())
-    models = sorted({MODEL_SHORT(r["model"]) for r in search["results"]})
-    n_search, n_memory = len(search["results"]), len(memory["results"]) if memory else 0
-    when = long_date(search["created_at"])
-    stages = ", ".join(f"{per_stage[s]} {STAGE_LABEL[s].lower()}" for s in STAGES if per_stage[s])
-    modes = "With web search" + (" and from memory" if memory else "")
-    cards = [
-        ("Brand", brand, "Example client"),
-        ("Market", market or "Not set", "Prices in pounds, UK rivals"),
-        ("Shopper prompts", f"{len(questions)} questions", stages),
-        ("Assistants", ", ".join(models), "Through their official APIs"),
-        ("Modes", f"{2 if memory else 1} modes", modes + ": what AI finds now, and what it learned in training"),
-        ("Runs", f"{search.get('repeats', 3)} per prompt", "Because answers vary from run to run"),
-    ]
-    card_html = "".join(f"<div class='card'><p class='step'>{e(k)}</p><p class='v'>{e(v)}</p><p class='small'>{e(sub)}</p></div>"
-                        for k, v, sub in cards)
-    href = e(report_href)
-    memory_part = f", {n_memory} from memory" if memory else ""
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(brand)} AI Visibility Scan</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
-<style>{CSS}{LANDING_CSS}</style></head><body>
-<header><p style="color:#B9B2F0;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin:0">DEPT® prototype · AI Visibility Scan</p>
-<h1>Run a scan: {e(brand)}</h1><p>What ChatGPT, Claude and Gemini tell UK shoppers about a brand, what they get wrong, and how to fix it. Not affiliated with {e(brand)}.</p></header>
-<main>
-<section style="border-bottom:0">
-<p class="eyebrow">1 · Scan setup</p>
-<h2>What goes into the scan</h2>
-<p class="lede">These inputs are fixed for this demo. For a new client, they come from one brand file: its facts, rivals and the questions its shoppers ask.</p>
-<div class="grid g3 cfg">{card_html}</div>
-
-<div class="card dept" style="margin-top:20px" id="start">
-<p class="eyebrow" style="margin-bottom:4px">2 · Replay</p>
-<h3>Replay the saved {e(brand)} scan</h3>
-<p class="small">This uses saved results from {e(when)}, so it needs no sign-in and no API keys. A live scan runs from the command line.</p>
-<div class="actions">
-<button type="button" class="btn primary" id="replay" aria-controls="done" aria-expanded="false">Replay {e(brand)} scan</button>
-<a class="btn secondary" href="{href}">Open existing report</a>
-</div>
-</div>
-
-<div class="card good" style="margin-top:14px" id="done" hidden role="status">
-<p class="eyebrow" style="margin-bottom:4px;color:var(--good)">3 · Results</p>
-<h3 tabindex="-1">Scan complete</h3>
-<p class="small">Run date: {e(when)} · {n_search + n_memory} answers: {n_search} with web search{memory_part}.</p>
-<div class="actions"><a class="btn primary" href="{href}#summary">Open report</a></div>
-</div>
-</section>
-</main>
-<footer>Code, data and method: <a href="https://github.com/princeede/ai-visibility-scan" style="color:var(--dept)">github.com/princeede/ai-visibility-scan</a></footer>
-<script>
-document.getElementById('replay').addEventListener('click', function () {{
-  var done = document.getElementById('done');
-  done.hidden = false;
-  this.setAttribute('aria-expanded', 'true');
-  done.querySelector('h3').focus();
-}});
-</script></body></html>"""
 
 
 def main() -> None:
@@ -461,21 +383,24 @@ def main() -> None:
     ap.add_argument("--example-search", help="run with the worked-example question, web search on")
     ap.add_argument("--example-memory", help="run with the worked-example question, from memory")
     ap.add_argument("--out", default=None)
-    ap.add_argument("--landing", default=str(ROOT / "index.html"),
-                    help="where to write the reviewer's entry page (default: index.html at the repo root); 'none' to skip")
+    ap.add_argument("--app", default=str(ROOT / "index.html"),
+                    help="where to write the reviewer app (default: index.html at the repo root); 'none' to skip")
     a = ap.parse_args()
     load = lambda p: json.load(open(p)) if p else None
     search, memory = load(a.search), load(a.memory)
-    page = build(a.brand, search, memory, load(a.example_search), load(a.example_memory))
+    ex_search, ex_memory = load(a.example_search), load(a.example_memory)
+    page = build(a.brand, search, memory, ex_search, ex_memory)
     out = Path(a.out or ROOT / "report" / f"{a.brand}-report.html")
     out.parent.mkdir(exist_ok=True)
     out.write_text(page)
     print(f"Wrote {out} ({len(page) // 1024} KB)")
-    if a.landing != "none":
-        landing = Path(a.landing)
-        href = Path(os.path.relpath(out.resolve(), landing.resolve().parent)).as_posix()  # project-relative, works under any Pages path
-        landing.write_text(build_landing(a.brand, search, memory, href))
-        print(f"Wrote {landing} (links to {href})")
+    if a.app != "none":
+        from .app import build_app
+
+        app = Path(a.app)
+        href = Path(os.path.relpath(out.resolve(), app.resolve().parent)).as_posix()  # project-relative, works under any Pages path
+        app.write_text(build_app(a.brand, search, memory, ex_search, ex_memory, href))
+        print(f"Wrote {app} (links to {href})")
 
 
 if __name__ == "__main__":
