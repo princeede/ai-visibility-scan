@@ -67,12 +67,22 @@ def stage_numbers(run: dict, brand: str) -> dict:
         if st not in sc:
             continue
         main = info["main"]
+        rows = [r for r in run["results"] if r["question"]["stage"] == st and r["judgement"]]
         if main == "accuracy_pct":
-            rows = [r for r in run["results"] if r["question"]["stage"] == st and not r["question"].get("control")]
-            out[st] = {"value": accuracy(rows), "ci": bootstrap(rows), "kind": "right"}
+            rows = [r for r in rows if not r["question"].get("control")]
+            v = _verdicts(rows)
+            out[st] = {"value": accuracy(rows), "ci": bootstrap(rows), "kind": "right",
+                       "of": f"{v['accurate']} of {v['accurate'] + v['wrong']} claims"}
+        elif main == "mention_pct":
+            o = sc[st]["overall"]
+            out[st] = {"value": o[main], "ci": tuple(sc[st]["spread"]) if sc[st]["spread"] else None, "kind": "named",
+                       "of": f"{o['mentioned_open']} of {o['open_answers']} answers"}
         else:
+            own = sum(r["judgement"]["brand_mentioned"] for r in rows)
+            names = {brand.lower()}
+            rivals = sum(len({c.strip() for c in r["judgement"]["competitors"] if c.strip() and c.strip().lower() not in names}) for r in rows)
             out[st] = {"value": sc[st]["overall"][main], "ci": tuple(sc[st]["spread"]) if sc[st]["spread"] else None,
-                       "kind": "named" if main == "mention_pct" else "share"}
+                       "kind": "share", "of": f"{own} of {own + rivals} mentions"}
     return out
 
 
@@ -197,7 +207,7 @@ def stage_cards(nums: dict, mode: str) -> str:
         cls = "bad" if weak else "good" if good else ""
         ci = f"<p class='ci'>range {n['ci'][0]}–{n['ci'][1]}%</p>" if n["ci"] and n["ci"][0] != n["ci"][1] else "<p class='ci'>same in every run</p>" if n["ci"] else ""
         cards.append(f"<div class='card {cls}'><p class='step'>{i} · {e(STAGE_LABEL[st])}</p><p class='num'>{pct(n['value'])}</p>"
-                     f"<p class='small'>{labels[n['kind']]}</p>{ci}</div>")
+                     f"<p class='small'>{labels[n['kind']]}</p><p class='ci'>{e(n.get('of', ''))} · {'with web search' if mode == 'search' else 'from memory'}</p>{ci}</div>")
     return f"<div class='grid g4' data-mode='{mode}'>{''.join(cards)}</div>"
 
 
@@ -298,7 +308,7 @@ def build(slug: str, search: dict, memory: dict | None, ex_search: dict | None, 
 <h2>What's wrong, and where it came from</h2>
 <p class="lede">{len(wrong)} wrong claims in the web-search answers, sorted by cause with simple rules in the brand file. Each shows what the assistant said, the fact it got wrong, and the sites it cited.</p>
 <div class="grid g2">
-<div class="card"><h3>Where old model names come from</h3><p class="small">Of answers citing each site, the share that names a model {e(brand)} no longer sells new. Second-hand sites come up on used-bike questions, where old models are expected.</p>{share_bars}</div>
+<div class="card"><h3>Sites cited in answers that name old models</h3><p class="small">Evidence to investigate, not proof of cause. Of answers citing each site (5 or more), the share that names a model {e(brand)} no longer sells new. Second-hand sites come up on used-bike questions, where old models are expected.</p>{share_bars}</div>
 <div class="card"><h3>Citing {e(brand)}'s own site goes with better answers</h3><table><tr><th>Stage</th><th>Cites {e(own[0] if own else 'brand site')}</th><th>Doesn't</th></tr>{acc_rows}</table>
 <p class="small" style="margin-top:10px">Most cited sites: {e(top)}. A correlation across different answers, not a controlled test: the Prove section is the test.</p></div>
 </div>
@@ -332,11 +342,11 @@ def build(slug: str, search: dict, memory: dict | None, ex_search: dict | None, 
                     f"<td>{d['mentioned']}/{d['n']}</td><td>{pct(d['accuracy'])}</td><td>{pct(m.get('accuracy'))}</td></tr>")
     rel_html = ""
     if rel:
-        rel_html = (f"<div class='card'><h3>Checking the checker</h3><p class='small'>The same {rel['answers']} answers scored twice by the AI judge:</p>"
+        rel_html = (f"<div class='card'><h3>Judge consistency</h3><p class='small'>The same {rel['answers']} answers scored twice by the AI judge. This is agreement with itself, not accuracy against a human:</p>"
                     f"<div class='bar'><span class='l'>Brand mentioned</span><span class='t'><span class='f good' style='width:{rel['brand_mentioned']['agreement_pct']}%;display:block'></span></span><span class='v'>{rel['brand_mentioned']['agreement_pct']}%</span></div>"
                     f"<div class='bar'><span class='l'>Top pick</span><span class='t'><span class='f good' style='width:{rel['top_pick_is_brand']['agreement_pct']}%;display:block'></span></span><span class='v'>{rel['top_pick_is_brand']['agreement_pct']}%</span></div>"
                     f"<div class='bar'><span class='l'>Contains a wrong claim</span><span class='t'><span class='f' style='width:{rel['has_wrong_claim']['agreement_pct']}%;display:block;background:#E9A23B'></span></span><span class='v'>{rel['has_wrong_claim']['agreement_pct']}%</span></div>"
-                    f"<p class='small'>So mentions are reported as they are; accuracy is shown as a range, and a strategist reviews every wrong claim.</p></div>")
+                    f"<p class='small'>So mentions are reported as they are; accuracy is shown as a range, and a strategist reviews every wrong claim before it reaches a client.</p></div>")
     controls = sum(d["control"] for d in pq_s.values())
     prove = f"""
 <section id="prove"><p class="eyebrow">4 · Prove</p>

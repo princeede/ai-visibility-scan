@@ -332,7 +332,7 @@ function cards() {
     {k: '3 · Choose', big: oneIn(N.choose), line: N.choose <= 80 ? `price and model facts are wrong, ${where}.` : `of price and model facts are right, ${where}.`, tone: N.choose < 70 ? 'bad' : 'ink',
      pts: [...(top.length ? [{t: top.map(([k, v]) => `${v} × ${label[k].toLowerCase()}`).join(' · '), s: `Wrong claims, ${MODE_LABEL[S.mode].toLowerCase()}`}] : []),
            ...(exWrong ? [{t: `“${exWrong.said}”`, s: `${exWrong.model}, from memory · right answer: ${D.example.right}`}] : []),
-           ...(D.oldNameSources.length && S.mode === 'search' ? [{t: `Old model names come with ${D.oldNameSources.map((x) => x[0]).join(', ')}`, s: 'Traced from the sites AI cited'}] : [])]},
+           ...(D.oldNameSources.length && S.mode === 'search' ? [{t: `Answers naming old models often cite ${D.oldNameSources.map((x) => x[0]).join(', ')}`, s: 'Cited sites: evidence to investigate, not proof of cause'}] : [])]},
     {k: '4 · After-sale', big: `${N.after}%`, line: `of warranty and service facts are right, ${where}.`, tone: N.after >= 85 ? 'good' : 'ink',
      pts: [...(O ? [{t: `${MODE_LABEL[other]}: ${O.after}%`, s: 'Same questions, other mode'}] : []), ...(warranty ? [{t: warranty.text, s: `Found on ${D.domain}`}] : [])]},
     {k: 'The fix plan', big: `${D.fixes.length}`, line: 'fixes, each with the DEPT® team that would make it.', tone: 'ink',

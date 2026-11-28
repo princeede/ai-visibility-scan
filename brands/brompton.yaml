@@ -133,7 +133,7 @@ fixes:
     teams: "Commerce · PR · retail partners"
   - id: content
     title: "Answer what people ask"
-    what: "Plain answers to the questions where Brompton is missing: trains, the Tube, Eurostar, whether folding bikes are worth it."
+    what: "Plain answers to the questions where Brompton is missing: trains, the Tube, whether folding bikes are worth it."
     teams: "Content · customer care"
 
 # Problems found on brompton.com itself (our audit, 28 Nov 2026), each with the fix it feeds.
@@ -150,7 +150,7 @@ site_findings:
 limits:
   - "3 runs per question; published guidance recommends 7 or more, so treat stage numbers as ranges."
   - "Answers come from the assistants' APIs (Claude Haiku 5.5, gpt-5-mini, Gemini 3.8 Flash), not the consumer apps, which add memory and personalisation."
-  - "An AI judge checks the claims. Scoring the same answers twice agreed 100% on mentions and 85% on wrong claims, so a strategist reviews every wrong claim."
+  - "An AI judge checks the claims. Judge consistency (the same answers scored twice) was 100% on mentions and 85% on wrong claims; that is agreement with itself, not accuracy, so a strategist reviews every wrong claim."
   - "Web search fees are billed per search and are not in the cost shown."
   - "Reddit and Google's 'People also ask' couldn't be reached by the research tools; check them by hand before fixing the question set."
 

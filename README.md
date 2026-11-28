@@ -36,7 +36,7 @@ uv run brand-report brompton --search runs/<grounded>.json --memory runs/<memory
     --example-search runs/<example grounded>.json --example-memory runs/<example memory>.json
 ```
 
-Every live command prints a cost estimate and asks before spending anything. The full scan (720 answers) cost $4.10 in AI fees on 28 Nov 2026. Web search fees are billed per search and aren't included.
+Every live command prints a cost estimate and asks before spending anything. The full scan (720 answers) cost $4.11 in AI fees on 28 Nov 2026. Web search fees are billed per search and aren't included.
 
 Other tools:
 
@@ -79,6 +79,6 @@ brand file ─► catalogue.py ─► providers.py ─► judge.py ─► scan.p
 
 - **3 runs per question.** Published guidance recommends 7 or more, so treat stage numbers as ranges.
 - **APIs, not apps.** Answers come from the assistants' APIs (Claude Haiku 5.5, gpt-5-mini, Gemini 3.8 Flash), not the consumer apps, which add memory and personalisation.
-- **The judge is an LLM.** Scoring the same answers twice agreed 100% on mentions and 85% on "contains a wrong claim". So accuracy is reported as a range, and a strategist reviews every wrong claim. Next: a hand-labelled golden set, checked in CI, as I've done before for a support agent's evals.
+- **The judge is an LLM.** Judge consistency (the same answers scored twice) was 100% on mentions and 85% on "contains a wrong claim". That is agreement with itself, not accuracy against a human. So accuracy is reported as a range, and a strategist reviews every wrong claim. Next: a hand-labelled golden set, checked in CI, as I've done before for a support agent's evals.
 - **Claude judges Claude's answers.** That risks self-preference bias. Next: a judge from a different provider, or two judges that must agree.
 - **Search fees** aren't included in the cost shown.
