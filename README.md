@@ -11,9 +11,9 @@ The example brand is Brompton. The prototype isn't affiliated with Brompton.
 
 ## See the result (no keys needed)
 
-**Live:** https://princeede.github.io/ai-visibility-scan/report/brompton-report.html
+**Start here:** https://princeede.github.io/ai-visibility-scan/ shows the scan setup, replays the saved Brompton scan from 28 November 2026 (720 answers, no sign-in or API keys), and opens the report.
 
-Or open [report/brompton-report.html](report/brompton-report.html) locally. It's one self-contained file built from the saved runs in `runs/`.
+The report itself: https://princeede.github.io/ai-visibility-scan/report/brompton-report.html, or open [report/brompton-report.html](report/brompton-report.html) locally. Both pages are static files built from the saved runs in `runs/` by `uv run brand-report`.
 
 ## Run it
 

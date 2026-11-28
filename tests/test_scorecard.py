@@ -116,3 +116,19 @@ def test_report_builds_from_a_run():
     for section in ('id="summary"', 'id="trace"', 'id="fix"', 'id="prove"', 'id="method"'):
         assert section in page
     assert "One source of product truth" in page and "<script>" in page
+
+
+def test_landing_page_shows_setup_and_links_to_the_report():
+    from datetime import datetime, timezone
+
+    from scanner.report import build_landing
+    from scanner.scan import scorecard as make_scorecard
+
+    brand, results, _ = run_mock(repeats=2)
+    run = {"id": "mock", "brand": brand.brand, "created_at": datetime(2026, 11, 28, tzinfo=timezone.utc).isoformat(),
+           "repeats": 2, "scorecard": make_scorecard(brand, results), "results": [r.model_dump() for r in results]}
+    page = build_landing("brompton", run, run, "report/brompton-report.html")
+    assert "Replay Brompton scan" in page and "28 November 2026" in page
+    assert 'href="report/brompton-report.html#summary"' in page and 'href="report/brompton-report.html"' in page
+    assert f"{2 * len(results)} answers" in page and 'id="done" hidden' in page
+    assert "/ai-visibility-scan/" not in page  # links stay project-relative
