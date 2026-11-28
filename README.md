@@ -11,7 +11,9 @@ The example brand is Brompton. The prototype isn't affiliated with Brompton.
 
 ## See the result (no keys needed)
 
-Open **[report/brompton-report.html](report/brompton-report.html)** in a browser. It's one self-contained file built from the saved runs in `runs/`.
+**Live:** https://princeede.github.io/ai-visibility-scan/report/brompton-report.html
+
+Or open [report/brompton-report.html](report/brompton-report.html) locally. It's one self-contained file built from the saved runs in `runs/`.
 
 ## Run it
 
