@@ -1,0 +1,307 @@
+{
+ "read_at": "2026-11-28T12:31:32+00:00",
+ "sitemap": "https://sm.brompton.com/www-sm-prd.xml",
+ "products": [
+  {
+   "name": "T Line - 1-speed",
+   "url": "https://www.brompton.com/p/821/t-line-one-23",
+   "min_price": 4549.0,
+   "max_price": 4549.0,
+   "in_stock": true
+  },
+  {
+   "name": "T Line - 4-speed",
+   "url": "https://www.brompton.com/p/830/t-line-urban-23",
+   "min_price": 5099.0,
+   "max_price": 5099.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric P Line - 4-speed - Renewed - Grade 1",
+   "url": "https://www.brompton.com/p/1006/electric-p-line-urban-renewed-grade-1",
+   "min_price": 2959.0,
+   "max_price": 3047.0,
+   "in_stock": true
+  },
+  {
+   "name": "A Line - 3-speed",
+   "url": "https://www.brompton.com/p/1029/a-line-23",
+   "min_price": 999.0,
+   "max_price": 999.0,
+   "in_stock": true
+  },
+  {
+   "name": "T Line - 12-speed",
+   "url": "https://www.brompton.com/p/1090/t-line-explore-12-speed",
+   "min_price": 5299.0,
+   "max_price": 5299.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric P Line with Roller Frame - 12 Speed - Renewed - Grade 1",
+   "url": "https://www.brompton.com/p/1288/electric-p-line-explore-with-roller-frame-12-speed-renewed-grade-1",
+   "min_price": 3590.0,
+   "max_price": 3689.0,
+   "in_stock": true
+  },
+  {
+   "name": "G Line with Roller Frame - 8-speed",
+   "url": "https://www.brompton.com/p/1347/g-line-with-roller-frame-8-speed",
+   "min_price": 2749.0,
+   "max_price": 2749.0,
+   "in_stock": true
+  },
+  {
+   "name": "C Line - 12-speed",
+   "url": "https://www.brompton.com/p/1601/c-line-12-speed-uk",
+   "min_price": 1819.0,
+   "max_price": 1819.0,
+   "in_stock": true
+  },
+  {
+   "name": "C Line - 4-speed",
+   "url": "https://www.brompton.com/p/1751/c-line-4-speed-uk",
+   "min_price": 1509.0,
+   "max_price": 1509.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric C Line - e-Motiq system - 4-speed",
+   "url": "https://www.brompton.com/p/1760/electric-c-line-e-motiq-system-4-speed-uk",
+   "min_price": 2999.0,
+   "max_price": 3219.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric C Line with Advance Roller Frame - e-Motiq system - 4-speed",
+   "url": "https://www.brompton.com/p/1761/electric-c-line-with-superroll-e-motiq-system-4-speed-uk",
+   "min_price": 3079.0,
+   "max_price": 3079.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric P Line with Advance Roller Frame - e-Motiq system - 4-speed",
+   "url": "https://www.brompton.com/p/1762/electric-p-line-with-superroll-e-motiq-system-4-speed-uk",
+   "min_price": 3879.0,
+   "max_price": 3879.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric T Line - e-Motiq system - 1-speed",
+   "url": "https://www.brompton.com/p/1763/electric-t-line-e-motiq-system-1-speed-uk",
+   "min_price": 5799.0,
+   "max_price": 5799.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric T Line - e-Motiq system - 4-speed",
+   "url": "https://www.brompton.com/p/1764/electric-t-line-e-motiq-system-4-speed-uk",
+   "min_price": 5999.0,
+   "max_price": 5999.0,
+   "in_stock": true
+  },
+  {
+   "name": "C Line - 4-speed - Renewed - Grade 1",
+   "url": "https://www.brompton.com/p/1825/c-line-4-speed-renewed-grade-1",
+   "min_price": 1259.0,
+   "max_price": 1259.0,
+   "in_stock": true
+  },
+  {
+   "name": "G Line with Roller Frame - 8-speed - Renewed - Grade 1",
+   "url": "https://www.brompton.com/p/1839/g-line-with-roller-frame-8-speed-renewed-grade-1",
+   "min_price": 0.0,
+   "max_price": 2339.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric G Line with Roller Frame - 4-speed - Renewed - Grade 1",
+   "url": "https://www.brompton.com/p/1842/electric-g-line-with-roller-frame-4-speed-renewed-grade-1",
+   "min_price": 3149.0,
+   "max_price": 3149.0,
+   "in_stock": true
+  },
+  {
+   "name": "P Line - 4-speed",
+   "url": "https://www.brompton.com/p/1845/p-line-4-speed-v2-uk",
+   "min_price": 2399.0,
+   "max_price": 2399.0,
+   "in_stock": true
+  },
+  {
+   "name": "P Line with Advance Roller Frame - 12-speed",
+   "url": "https://www.brompton.com/p/1847/p-line-with-roller-frame-12-speed-v2-uk",
+   "min_price": 2679.0,
+   "max_price": 2899.0,
+   "in_stock": true
+  },
+  {
+   "name": "P Line - 12-speed",
+   "url": "https://www.brompton.com/p/1848/p-line-12-speed-v2-uk",
+   "min_price": 2599.0,
+   "max_price": 2819.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric P Line - 12-speed - Renewed - Grade 2",
+   "url": "https://www.brompton.com/p/1854/electric-p-line-12-speed-renewed-grade-2",
+   "min_price": 3310.0,
+   "max_price": 3310.0,
+   "in_stock": true
+  },
+  {
+   "name": "C Line - 2-speed - Reworked - Grade 4",
+   "url": "https://www.brompton.com/p/1868/c-line-2-speed-reworked-grade-4",
+   "min_price": 909.0,
+   "max_price": 909.0,
+   "in_stock": true
+  },
+  {
+   "name": "C Line - 6-speed - Reworked - Grade 4",
+   "url": "https://www.brompton.com/p/1869/c-line-6-speed-reworked-grade-4",
+   "min_price": 1014.0,
+   "max_price": 1014.0,
+   "in_stock": false
+  },
+  {
+   "name": "C Line - 12-speed - Renewed - Grade 1",
+   "url": "https://www.brompton.com/p/1893/c-line-12-speed-renewed-grade-1",
+   "min_price": 1403.0,
+   "max_price": 1403.0,
+   "in_stock": true
+  },
+  {
+   "name": "C Line - 12-speed - Renewed - Grade 3",
+   "url": "https://www.brompton.com/p/2677/c-line-12-speed-renewed-grade-3",
+   "min_price": 1279.0,
+   "max_price": 1279.0,
+   "in_stock": true
+  },
+  {
+   "name": "C Line - 4-speed",
+   "url": "https://www.brompton.com/p/2727/c-line-4-speed-my27",
+   "min_price": 1449.0,
+   "max_price": 1559.0,
+   "in_stock": true
+  },
+  {
+   "name": "C Line with Advance Roller Frame - 4 Speed",
+   "url": "https://www.brompton.com/p/2728/c-line-with-roller-frame-4-speed-my27",
+   "min_price": 1529.0,
+   "max_price": 1639.0,
+   "in_stock": true
+  },
+  {
+   "name": "C Line with Advance Roller Frame - 12-speed",
+   "url": "https://www.brompton.com/p/2729/c-line-with-roller-frame-12-speed-my27",
+   "min_price": 1699.0,
+   "max_price": 1809.0,
+   "in_stock": true
+  },
+  {
+   "name": "P Line - 4-speed",
+   "url": "https://www.brompton.com/p/2730/p-line-4-speed-my27",
+   "min_price": 2599.0,
+   "max_price": 2819.0,
+   "in_stock": true
+  },
+  {
+   "name": "P Line with Advance Roller Frame - 4-speed",
+   "url": "https://www.brompton.com/p/2731/p-line-with-superroll-4-speed-my27",
+   "min_price": 2679.0,
+   "max_price": 2899.0,
+   "in_stock": true
+  },
+  {
+   "name": "P Line with Advance Roller Frame - 12-speed",
+   "url": "https://www.brompton.com/p/2732/p-line-with-superroll-12-speed-my27",
+   "min_price": 2849.0,
+   "max_price": 3069.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric C Line with Advance Roller Frame - e-Motiq system - 4-speed",
+   "url": "https://www.brompton.com/p/2734/electric-c-line-with-superroll-e-motiq-system-4-speed-my27",
+   "min_price": 3199.0,
+   "max_price": 3309.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric P Line with Advance Roller Frame - e-Motiq system - 4-speed",
+   "url": "https://www.brompton.com/p/2744/electric-p-line-with-superroll-e-motiq-system-4-speed-my27",
+   "min_price": 4099.0,
+   "max_price": 4319.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric T Line with Advance Roller Frame - e-Motiq system - 4-speed",
+   "url": "https://www.brompton.com/p/2773/electric-t-line-e-motiq-system-4-speed-my27",
+   "min_price": 6429.0,
+   "max_price": 6429.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric P Line - e-Motiq system - 4-speed",
+   "url": "https://www.brompton.com/p/2838/electric-p-line-e-motiq-system-4-speed-uk",
+   "min_price": 3799.0,
+   "max_price": 4019.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric P Line - 4-speed - Renewed - Grade 1",
+   "url": "https://www.brompton.com/p/2840/electric-p-line-4-speed-renewed-grade-1",
+   "min_price": 3428.0,
+   "max_price": 3428.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric C Line with Roller Frame - 12-speed - Renewed - Grade 1",
+   "url": "https://www.brompton.com/p/2841/electric-c-line-with-roller-frame-12-speed-renewed-grade-1",
+   "min_price": 2764.0,
+   "max_price": 2764.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric C Line with Roller Frame - 12-speed - Renewed - Grade 3",
+   "url": "https://www.brompton.com/p/2845/electric-c-line-with-roller-frame-12-speed-renewed-grade-3",
+   "min_price": 2584.0,
+   "max_price": 2584.0,
+   "in_stock": true
+  },
+  {
+   "name": "P Line with Roller Frame - 4-speed - Renewed - Grade 1",
+   "url": "https://www.brompton.com/p/2850/p-line-with-roller-frame-4-speed-renewed-grade-1",
+   "min_price": 2870.0,
+   "max_price": 2870.0,
+   "in_stock": true
+  },
+  {
+   "name": "C Line - 12-speed - Reworked - Grade 4",
+   "url": "https://www.brompton.com/p/2865/c-line-12-speed-reworked-grade-4",
+   "min_price": 1273.0,
+   "max_price": 1273.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric C Line with Roller Frame - 4-speed - Renewed - Grade 3",
+   "url": "https://www.brompton.com/p/2866/electric-c-line-with-roller-frame-4-speed-renewed-grade-3",
+   "min_price": 2520.0,
+   "max_price": 2520.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric C Line - e-Motiq system - 4-speed - Renewed - Grade 1",
+   "url": "https://www.brompton.com/p/2867/electric-c-line-e-motiq-system-4-speed-renewed-grade-1",
+   "min_price": 2699.0,
+   "max_price": 2699.0,
+   "in_stock": true
+  },
+  {
+   "name": "Electric C Line with Advance Roller Frame - e-Motiq system - 4-speed - Renewed - Grade 1",
+   "url": "https://www.brompton.com/p/2869/electric-c-line-with-advance-roller-frame-e-motiq-system-4-speed-renewed-grade-1",
+   "min_price": 2771.0,
+   "max_price": 2771.0,
+   "in_stock": true
+  }
+ ]
+}

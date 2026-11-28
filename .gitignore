@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/*.json
+!runs/.gitkeep
+
+# The runs behind report/brompton-report.html are published so every number can be checked.
+!runs/brompton-rejudged-20261128-131130-grounded.json
+!runs/brompton-rejudged-20261128-131132.json
+!runs/brompton-20261128-142349-grounded.json
+!runs/brompton-20261128-115525.json
+!runs/reliability.json

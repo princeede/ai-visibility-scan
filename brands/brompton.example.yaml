@@ -1,0 +1,4 @@
+# One question used as the worked example in the report and deck: asked with web search on, 3 runs.
+# The memory-only answers to the same question are in runs/brompton-20261128-115525.json (pilot, 3 runs).
+questions:
+  - {stage: choose, q: "What's the cheapest Brompton you can buy new?"}

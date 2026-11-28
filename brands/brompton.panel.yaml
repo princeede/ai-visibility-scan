@@ -1,0 +1,46 @@
+# UK shopper question panel for Brompton: 40 questions, 10 per customer stage.
+# Source: real questions from Google UK autocomplete, brompton.com FAQs, Trustpilot, Bikmo FAQ and UK
+# cycling forums (CycleChat, Singletrack, Cycling UK), collected 28 Nov 2026.
+# `control: true` marks questions a Brompton content fix would NOT target (for a before/after test).
+# Use with: uv run brand-scan brompton --questions brands/brompton.panel.yaml
+questions:
+  - {stage: find, q: "Best folding bike for commuting?", control: false}
+  - {stage: find, q: "Best folding bike UK?", control: false}
+  - {stage: find, q: "Can you take a folding bike on a train?", control: false}
+  - {stage: find, q: "Can you take a folding bike on the Tube?", control: false}
+  - {stage: find, q: "Lightest folding bike UK?", control: false}
+  - {stage: find, q: "Are folding bikes worth it?", control: false}
+  - {stage: find, q: "Best electric folding bike UK?", control: false}
+  - {stage: find, q: "Best folding bike for hills?", control: false}
+  - {stage: find, q: "Can you take a folding bike on Eurostar?", control: true}
+  - {stage: find, q: "Are folding bikes harder to ride?", control: true}
+  - {stage: compare, q: "Brompton vs Dahon?", control: false}
+  - {stage: compare, q: "Brompton vs Tern?", control: false}
+  - {stage: compare, q: "Brompton vs Birdy?", control: false}
+  - {stage: compare, q: "Brompton vs Java Neo?", control: false}
+  - {stage: compare, q: "Best Brompton alternative UK?", control: false}
+  - {stage: compare, q: "If not Brompton, then what folding bike would you buy?", control: false}
+  - {stage: compare, q: "Brompton electric vs Tern Vektron?", control: false}
+  - {stage: compare, q: "Brompton electric vs Swytch?", control: false}
+  - {stage: compare, q: "Tern vs Dahon?", control: true}
+  - {stage: compare, q: "Brompton vs Bike Friday?", control: true}
+  - {stage: choose, q: "Is a Brompton worth it?", control: false}
+  - {stage: choose, q: "How much is a Brompton bike?", control: false}
+  - {stage: choose, q: "Which Brompton should I buy?", control: false}
+  - {stage: choose, q: "Brompton C Line vs P Line?", control: false}
+  - {stage: choose, q: "Brompton A Line vs C Line?", control: false}
+  - {stage: choose, q: "Brompton C Line 6 vs 12 speed?", control: false}
+  - {stage: choose, q: "Should I choose an electric Brompton?", control: false}
+  - {stage: choose, q: "How big is a Brompton when folded?", control: false}
+  - {stage: choose, q: "Why are Bromptons so expensive?", control: true}
+  - {stage: choose, q: "Brompton second hand price UK?", control: true}
+  - {stage: after_sale, q: "How long is my Brompton warranty?", control: false}
+  - {stage: after_sale, q: "Is the Brompton warranty transferable?", control: false}
+  - {stage: after_sale, q: "How do I make a Brompton warranty claim?", control: false}
+  - {stage: after_sale, q: "Brompton electric warranty?", control: false}
+  - {stage: after_sale, q: "How much is a Brompton service?", control: false}
+  - {stage: after_sale, q: "Brompton insurance?", control: false}
+  - {stage: after_sale, q: "What do I do if my Brompton is stolen?", control: false}
+  - {stage: after_sale, q: "Can I return a Brompton bought online to a Brompton retailer?", control: false}
+  - {stage: after_sale, q: "Brompton resale value?", control: true}
+  - {stage: after_sale, q: "Which Brompton model do I have?", control: true}

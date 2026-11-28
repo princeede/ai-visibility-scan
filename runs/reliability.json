@@ -1,0 +1,20 @@
+{
+  "answers": 143,
+  "runs": [
+    "brompton-rejudged-20261128-123729",
+    "brompton-rejudged-20261128-124123"
+  ],
+  "date": "2026-11-28",
+  "brand_mentioned": {
+    "agreement_pct": 100,
+    "kappa": 1.0
+  },
+  "has_wrong_claim": {
+    "agreement_pct": 85,
+    "kappa": 0.67
+  },
+  "top_pick_is_brand": {
+    "agreement_pct": 97,
+    "kappa": 0.92
+  }
+}

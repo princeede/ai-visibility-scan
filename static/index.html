@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand scanner</title>
+<style>
+  :root {
+    --ink: #16181d; --muted: #646a76; --line: #e3e5ea; --bg: #f6f6f3; --card: #fff;
+    --good: #1f7a4d; --good-bg: #e6f4ec; --bad: #b42318; --bad-bg: #fdecea; --warn: #8a5a00; --warn-bg: #fff4dc;
+    --accent: #2b4acb;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 1100px; margin: 0 auto; padding: 32px 24px 80px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 22px; margin: 48px 0 6px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 4px; max-width: 760px; }
+  .lede { color: var(--muted); margin: 0 0 16px; font-size: 15px; }
+  .toolbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 20px 0 8px; }
+  select, button { font: inherit; font-size: 14px; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
+  button { cursor: pointer; } button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  button:disabled { opacity: .5; cursor: default; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .banner { background: var(--warn-bg); color: var(--warn); border: 1px solid #f0d9a8; padding: 10px 14px; border-radius: 10px; margin: 16px 0; font-size: 14px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+  .card h3 { margin: 0 0 14px; font-size: 16px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .stat .n { font-size: 30px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+  .stat .l { font-size: 12px; color: var(--muted); }
+  .n.good { color: var(--good); } .n.bad { color: var(--bad); } .n.mid { color: var(--warn); }
+  .instead { margin-top: 14px; font-size: 14px; color: var(--muted); }
+  .instead b { color: var(--ink); }
+  .wrong { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; margin-top: 16px; }
+  .claim { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--bad); border-radius: 10px; padding: 14px 16px; }
+  .claim .said { font-weight: 600; } .claim .said::before { content: "AI said: "; color: var(--bad); font-weight: 600; }
+  .claim .truth { margin-top: 6px; } .claim .truth::before { content: "Actually: "; color: var(--good); font-weight: 600; }
+  .claim .where { margin-top: 8px; font-size: 12px; color: var(--muted); }
+  .empty { color: var(--muted); font-style: italic; }
+  .bars { margin-top: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; }
+  .bar { display: grid; grid-template-columns: 140px 1fr 40px; gap: 12px; align-items: center; margin: 8px 0; font-size: 14px; }
+  .bar .track { background: #eef0f4; border-radius: 6px; height: 14px; overflow: hidden; }
+  .bar .fill { background: #8b98b8; height: 100%; } .bar.own .fill { background: var(--accent); }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; margin-top: 16px; font-size: 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { background: #fafafa; font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+  td.q { width: 30%; } .tag { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .pill { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 999px; margin: 0 4px 4px 0; }
+  .pill.yes { background: var(--good-bg); color: var(--good); } .pill.no { background: #eef0f4; color: var(--muted); }
+  .pill.bad { background: var(--bad-bg); color: var(--bad); } .pill.err { background: var(--warn-bg); color: var(--warn); }
+  details summary { cursor: pointer; color: var(--accent); font-size: 13px; margin-top: 4px; }
+  details .ans { white-space: pre-wrap; margin-top: 6px; color: #333; font-size: 13px; max-height: 320px; overflow: auto; background: #fafafa; padding: 8px; border-radius: 6px; }
+  .judge { font-size: 13px; margin-top: 4px; }
+  .progress { font-size: 14px; color: var(--muted); }
+  footer { margin-top: 48px; font-size: 13px; color: var(--muted); }
+  .journey { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 16px; }
+  .stage { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .stage .step { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+  .stage .goal { font-size: 13px; color: var(--muted); margin: 2px 0 12px; }
+  .stage .n { font-size: 36px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; }
+  .stage .l { font-size: 12px; color: var(--muted); }
+  .stage .range { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .stage .hl { font-size: 14px; margin: 12px 0 10px; }
+  .stage table { margin: 0; border: 0; border-radius: 0; font-size: 13px; }
+  .stage td, .stage th { padding: 5px 0; } .stage td:last-child { text-align: right; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">What AI tells shoppers about your brand</h1>
+  <p class="sub" id="subtitle">Pick a scan, or run a new one.</p>
+
+  <div class="toolbar">
+    <select id="runPicker" aria-label="Past scans"></select>
+    <select id="brandPicker" aria-label="Brand"></select>
+    <button class="primary" id="runLive">Run live scan</button>
+    <button id="runMock">Run mock scan</button>
+    <span class="progress" id="progress"></span>
+  </div>
+  <div class="meta" id="meta"></div>
+  <div id="mockBanner" class="banner" hidden>Mock data. These answers are canned test text, not real model output. Run a live scan for real results.</div>
+
+  <section id="report" hidden>
+    <div id="journeyWrap">
+      <h2>Along the customer journey</h2>
+      <p class="lede">The questions are grouped by what the shopper is trying to do. Each stage shows the number that matters most there: early on, whether the brand shows up; later, whether what AI says is true.</p>
+      <div class="journey" id="journey"></div>
+    </div>
+
+    <h2>Scorecard by assistant</h2>
+    <p class="lede">"Shows up" counts answers to open questions, where the shopper didn't name the brand. "Facts right" checks every claim against the brand's own fact sheet.</p>
+    <div class="cards" id="cards"></div>
+
+    <h2>What AI gets wrong</h2>
+    <p class="lede">Claims that contradict the fact sheet, or products the brand doesn't make.</p>
+    <div class="wrong" id="wrongList"></div>
+
+    <h2>Who gets recommended</h2>
+    <p class="lede">How often each brand is named in answers to the open questions, across all assistants.</p>
+    <div class="bars" id="bars"></div>
+
+    <h2>Every answer</h2>
+    <p class="lede">Click to read what each assistant said and why it was scored that way.</p>
+    <table id="answers"></table>
+
+    <footer id="footer"></footer>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const tone = (pct, goodAt, okAt) => pct == null ? "" : pct >= goodAt ? "good" : pct >= okAt ? "mid" : "bad";
+const api = async (url, opts) => { const r = await fetch(url, opts); if (!r.ok) throw new Error((await r.json()).detail || r.statusText); return r.json(); };
+
+async function loadPickers(selectId) {
+  const [runs, brands] = await Promise.all([api("/api/runs"), api("/api/brands")]);
+  $("brandPicker").innerHTML = brands.map((b) => `<option>${esc(b)}</option>`).join("");
+  $("runPicker").innerHTML = runs.length
+    ? runs.map((r) => `<option value="${esc(r.id)}">${esc(r.brand)} · ${new Date(r.created_at).toLocaleString()}${r.mock ? " · MOCK" : ""}</option>`).join("")
+    : `<option value="">No scans yet</option>`;
+  const id = selectId || runs[0]?.id;
+  if (id) { $("runPicker").value = id; await show(id); }
+}
+
+const MAIN_LABEL = {
+  mention_pct: ["named when the shopper didn't name the brand", 67, 34],
+  share_of_voice_pct: ["of all brand mentions", 50, 25],
+  top_pick_pct: ["of answers pick the brand", 67, 34],
+  accuracy_pct: ["of checked claims are right", 90, 70],
+};
+const pctText = (v) => (v == null ? "–" : v + "%");
+const STAGE_LABEL = { find: "Find", compare: "Compare", choose: "Choose", after_sale: "After-sale" };
+const tagFor = (q) => q.stage ? STAGE_LABEL[q.stage] : q.type === "discovery" ? "Open question" : "About the brand";
+
+function journey(stages) {
+  return Object.values(stages).map((st, i) => {
+    const [label, goodAt, okAt] = MAIN_LABEL[st.main], v = st.overall[st.main];
+    const range = !st.spread ? "" : st.spread[0] === st.spread[1] ? "Same in every run" : `Range ${st.spread[0]}–${st.spread[1]}% across runs`;
+    const rows = Object.entries(st.by_model).map(([m, s]) => `<tr><td>${esc(m)}</td><td>${pctText(s[st.main])}</td></tr>`).join("");
+    return `<div class="stage"><div class="step">${i + 1}. ${esc(st.label)}</div><div class="goal">${esc(st.goal)}</div>
+      <div class="n ${tone(v, goodAt, okAt)}">${pctText(v)}</div><div class="l">${esc(label)}</div><div class="range">${range}</div>
+      <p class="hl">${esc(st.headline)}</p><table>${rows}</table></div>`;
+  }).join("");
+}
+
+async function show(id) {
+  const run = await api(`/api/runs/${encodeURIComponent(id)}`);
+  const sc = run.scorecard, models = Object.keys(sc.models);
+  const nQ = new Set(run.results.map((r) => r.question.q)).size;
+
+  $("title").textContent = `What AI tells shoppers about ${run.brand}`;
+  const reps = run.repeats || 1;
+  $("subtitle").textContent = `We asked ${models.length} AI assistants ${nQ} questions shoppers ask${reps > 1 ? `, ${reps} times each` : ""}, then checked every answer against ${run.brand}'s own facts.`;
+  $("journeyWrap").hidden = !sc.stages;
+  if (sc.stages) $("journey").innerHTML = journey(sc.stages);
+  $("meta").textContent = `Scanned ${new Date(run.created_at).toLocaleString()} · Judge: ${run.judge_model} · Cost: $${sc.total_cost_usd.toFixed(4)}`;
+  $("mockBanner").hidden = !run.mock;
+
+  $("cards").innerHTML = models.map((m) => {
+    const s = sc.models[m], nOpen = s.open_answers ?? s.discovery_questions;
+    const instead = s.top_competitors.slice(0, 3).map(([n, c]) => `${esc(n)} (${c})`).join(", ") || "nobody";
+    return `<div class="card"><h3>${esc(m)}</h3><div class="stats">
+      <div class="stat"><div class="n ${tone(s.visibility_pct, 67, 34)}">${s.mentioned}/${nOpen}</div><div class="l">Shows up in open answers</div></div>
+      <div class="stat"><div class="n ${tone(s.accuracy_pct, 90, 70)}">${s.accuracy_pct == null ? "–" : s.accuracy_pct + "%"}</div><div class="l">Facts right (${s.accurate + s.wrong} checked)</div></div>
+      <div class="stat"><div class="n ${s.wrong ? "bad" : "good"}">${s.wrong}</div><div class="l">Wrong or invented claims</div></div>
+    </div>
+    <div class="instead">Named first in <b>${s.first_place}</b> of ${nOpen} open answers. Also recommends: <b>${instead}</b></div>
+    ${s.errors ? `<div class="instead"><span class="pill err">${s.errors} failed calls</span></div>` : ""}</div>`;
+  }).join("");
+
+  $("wrongList").innerHTML = sc.wrong_claims.length
+    ? sc.wrong_claims.map((w) => `<div class="claim"><div class="said">${esc(w.claim)}</div>
+        <div class="truth">${esc(w.correction || "Not in the fact sheet's product range.")}</div>
+        <div class="where">${esc(w.model)}${w.stage ? " · " + esc(STAGE_LABEL[w.stage] || w.stage) : ""} · asked “${esc(w.question)}”</div></div>`).join("")
+    : `<p class="empty">No wrong claims found.</p>`;
+
+  const ownMentions = sc.own_open_mentions ?? run.results.filter((r) => r.question.type === "discovery" && r.judgement?.brand_mentioned).length;
+  const rows = [[run.brand, ownMentions, true], ...sc.top_competitors.map(([n, c]) => [n, c, false])].sort((a, b) => b[1] - a[1]);
+  const max = Math.max(1, ...rows.map((r) => r[1]));
+  $("bars").innerHTML = rows.map(([n, c, own]) => `<div class="bar ${own ? "own" : ""}"><div>${own ? "<b>" + esc(n) + "</b>" : esc(n)}</div>
+    <div class="track"><div class="fill" style="width:${(100 * c) / max}%"></div></div><div>${c}</div></div>`).join("");
+
+  const byQ = {};
+  for (const r of run.results) ((byQ[r.question.q] ??= { tag: tagFor(r.question), cells: {} }).cells[r.model] ??= []).push(r);
+  $("answers").innerHTML = `<tr><th>Question</th>${models.map((m) => `<th>${esc(m)}</th>`).join("")}</tr>` +
+    Object.entries(byQ).map(([q, row]) => `<tr><td class="q"><div class="tag">${esc(row.tag)}</div>${esc(q)}</td>${models.map((m) => cell(row.cells[m])).join("")}</tr>`).join("");
+
+  $("footer").textContent = `Fact sheet: ${run.fact_sheet.source}. Answers come from each model's own knowledge (no web search), asked with no system prompt, the way a shopper would.`;
+  $("report").hidden = false;
+}
+
+// One cell = one assistant's answers to one question across the repeat runs. The pills and
+// summary show the first run that worked; one line says how the runs differed, because answers vary.
+function cell(runs) {
+  if (!runs?.length) return "<td></td>";
+  runs.sort((a, b) => (a.repeat || 1) - (b.repeat || 1));
+  const r = runs.find((x) => !x.error) || runs[0];
+  if (r.error) return `<td><span class="pill err">Failed</span><div class="judge">${esc(r.error)}</div></td>`;
+  const judged = runs.filter((x) => x.judgement);
+  const across = runs.length > 1
+    ? `<div class="judge">Mentioned in ${judged.filter((x) => x.judgement.brand_mentioned).length} of ${runs.length} runs${runs.some((x) => x.error) ? " · some failed" : ""}</div>`
+    : "";
+  const others = runs.filter((x) => x !== r && x.answer).map((x) => `<details><summary>Run ${x.repeat}</summary><div class="ans">${esc(x.answer)}</div></details>`).join("");
+  const j = r.judgement, wrong = j.claims.filter((c) => c.verdict === "wrong").length, ok = j.claims.filter((c) => c.verdict === "accurate").length;
+  const pills = [
+    j.brand_mentioned ? `<span class="pill yes">Mentioned${j.brand_rank ? " · #" + j.brand_rank : ""}</span>` : `<span class="pill no">Not mentioned</span>`,
+    ok ? `<span class="pill yes">${ok} right</span>` : "",
+    wrong ? `<span class="pill bad">${wrong} wrong</span>` : "",
+  ].join("");
+  const claims = j.claims.map((c) => `<li>${esc(c.claim)} — <i>${c.verdict.replaceAll("_", " ")}</i>${c.correction ? ` (${esc(c.correction)})` : ""}</li>`).join("");
+  return `<td>${pills}<div class="judge">${esc(j.summary)}</div>${across}
+    <details><summary>Read answer${runs.length > 1 ? " (run " + (r.repeat || 1) + ")" : ""}</summary><div class="ans">${esc(r.answer)}</div>${claims ? `<ul class="judge">${claims}</ul>` : ""}</details>${others}</td>`;
+}
+
+async function startScan(mock) {
+  const brand = $("brandPicker").value;
+  if (!mock) {
+    const est = await api(`/api/estimate?brand=${encodeURIComponent(brand)}`);
+    if (!est.ok) return alert(est.message);
+    if (!confirm(`Ask ${est.models.join(", ")}, ${est.repeats} times per question.\nEstimated cost: about $${est.cost_usd.toFixed(3)}. Run it?`)) return;
+  }
+  try { await api("/api/scan", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ brand, mock }) }); }
+  catch (e) { return alert(e.message); }
+  $("runLive").disabled = $("runMock").disabled = true;
+  const timer = setInterval(async () => {
+    const s = await api("/api/scan");
+    $("progress").textContent = s.running ? `Asking and checking… ${s.done}/${s.total}` : "";
+    if (!s.running) {
+      clearInterval(timer);
+      $("runLive").disabled = $("runMock").disabled = false;
+      if (s.error) alert(s.error); else await loadPickers(s.run_id);
+    }
+  }, 800);
+}
+
+$("runPicker").onchange = (e) => e.target.value && show(e.target.value);
+$("runLive").onclick = () => startScan(false);
+$("runMock").onclick = () => startScan(true);
+loadPickers();
+</script>
+</body>
+</html>

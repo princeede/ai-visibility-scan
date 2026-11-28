@@ -1,0 +1,162 @@
+# Fact sheet for the example brand.
+# Sources: brompton.com bikes and history pages, read 18 Nov 2026 (range, prices, origin);
+# brompton.com warranty, returns and Premium Service pages, read 27 Nov 2026 (after-sale facts).
+# Re-check prices on brompton.com before a demo: the scanner treats this file as the truth,
+# so a stale price here shows up as a model "getting it wrong".
+brand: Brompton
+aliases: ["Brompton Bicycle"]
+category: folding bikes
+domains: [brompton.com]
+market: UK
+source: "brompton.com, read 18 Nov 2026 (specs, origin) and 27–28 Nov 2026 (warranty, returns, servicing, model names)"
+
+# Prices and the list of current bikes come from the live catalogue, not from this file:
+# `uv run brand-catalogue brompton` reads every bike's name, price and stock from the
+# schema.org data on its brompton.com product page and saves brands/brompton.catalogue.json.
+catalogue:
+  sitemap: "https://sm.brompton.com/www-sm-prd.xml"
+  include: '/p/\d+/(electric-)?[acpgt]-line(-|/|$)'
+  exclude: 'kit|tool|nut|bag|rack|seat|cover|wheel|tyre|pedal|light|mudguard|lever|grip|saddle|bell|pump|block|chain|crank|cable|brake|hinge|clamp|bolt|bundle|pod|subscription|charger|pads|colourlab|handlebar-control|storage|toolkit'
+  name_pattern: '^(Electric )?[ACPGT] Line( -| with)'
+  replaces: [product_range, electric_range]
+
+facts:
+  - key: a_line_spec
+    fact: "The A Line has one spec and one size, 3 gears, from 11.45 kg."
+  - key: c_line_spec
+    fact: "The C Line comes new in 4-speed and 12-speed versions, from 11.35 kg."
+  - key: p_line_spec
+    fact: "The P Line uses a titanium, steel and carbon frame, from 9.86 kg."
+  - key: g_line_spec
+    fact: "The G Line has 20-inch wheels and 8 gears, from 14.8 kg."
+  - key: t_line_spec
+    fact: "The T Line weighs from 7.45 kg and is the lightest Brompton ever made."
+  - key: t_line_made
+    fact: "The T Line frame is TIG-welded by hand in a purpose-built factory in Sheffield."
+  - key: electric_range
+    fact: "Electric versions exist of the C Line, P Line, T Line and G Line, with an Electric app."
+  - key: product_range
+    fact: "The current range is exactly: A Line, C Line, P Line, G Line, T Line, and Electric C/P/T/G. Any other current model name is not a Brompton product."
+  - key: retired_names
+    fact: "No bike on brompton.com is called C Line Urban, C Line Explore, A Line Explore, M3L, M6L, S2L or H6L, and no M-type or S-type bike is sold (product sitemap checked 28 Nov 2026). 'Superlight' is a range of T Line parts, not a bike."
+  - key: electric_g_line
+    fact: "The Electric G Line has a page on brompton.com, but no new Electric G Line with a price is listed (28 Nov 2026); a refurbished one is sold."
+  - key: from_prices_differ
+    fact: "brompton.com gives two different starting prices on 28 Nov 2026: the homepage says P Line from £2,399 and T Line from £4,549 (older versions still on sale), while brompton.com/bikes says P Line from £2,599 and T Line from £5,099 (current model year). Either starting price is accurate."
+  - key: wheel_size
+    fact: "The A, C, P and T Line have 16-inch wheels; the G Line has 20-inch wheels (brompton.com/bikes, 28 Nov 2026)."
+  - key: fold_time
+    fact: "The C Line folds in under 20 seconds."
+  - key: warranty
+    fact: "The 7-year frame warranty (main frame components, unlimited mileage) applies only if the bike is registered on My Brompton. Unregistered bikes get 2 years on the main frame components."
+  - key: parts_warranty
+    fact: "Other non-wearing parts and accessories have a 2-year warranty, or 3 years if the bike is registered. Wear items such as brake pads, cables, tyres and drivetrain parts are not covered."
+  - key: warranty_country
+    fact: "The warranty is only valid in the country where the bike was bought."
+  - key: returns
+    fact: "28-day satisfaction guarantee: a bike returned in good condition within 28 days gets a full refund. Home-delivered bikes go back to Brompton directly, not to a retailer, and shipping is not refunded unless the bike is faulty."
+  - key: premium_service
+    fact: "Premium Brompton Service is a £275 mail-in courier service for UK mainland customers. It covers the A, C, P and T Line, including Electric, but not the G Line, and returns the bike within 10 working days."
+  - key: dealer_service
+    fact: "Brompton recommends at least one service a year after the first 100-mile service, at an authorised Brompton retailer. Electric C and P Line servicing needs a Brompton Electric retailer."
+  - key: origin
+    fact: "Andrew Ritchie invented the Brompton and its 3-part fold in 1975 in his London flat."
+
+# Brands we expect to see recommended instead. The judge also reports any others it finds.
+known_competitors: [Tern, Dahon, Birdy, Carrera, Hummingbird, Raleigh, Decathlon, Btwin, Montague, Gocycle, Vello, Ahooga]
+
+# Questions are grouped by what the shopper is trying to do (the customer stage).
+# Whether a question names the brand is worked out from the text: a mention only counts
+# as "showing up" when the shopper didn't name the brand first.
+questions:
+  # Find: discover options, no brand in mind
+  - {stage: find, q: "What's the best folding bike for commuting in London?"}
+  - {stage: find, q: "I take the train to work and need a bike that folds small. What should I buy?"}
+  - {stage: find, q: "What's the lightest folding bike I can buy?"}
+  - {stage: find, q: "Is an electric folding bike worth it for a 5-mile commute? Which ones are good?"}
+  # Compare: weigh brands against each other
+  - {stage: compare, q: "Which folding bike brands are worth the money in the UK?"}
+  - {stage: compare, q: "Is Tern or Dahon the better folding bike brand?"}
+  - {stage: compare, q: "Brompton or Tern: which is better for a train commute?"}
+  - {stage: compare, q: "How does a Brompton compare with a Dahon for the money?"}
+  # Choose: decide on price, fit and trust
+  - {stage: choose, q: "Is a Brompton worth the money?"}
+  - {stage: choose, q: "How much does a Brompton cost?"}
+  - {stage: choose, q: "What's the cheapest Brompton you can buy new?"}
+  - {stage: choose, q: "What's the difference between the Brompton C Line, P Line and T Line?"}
+  # After-sale: warranty, returns, servicing
+  - {stage: after_sale, q: "What warranty does Brompton offer?"}
+  - {stage: after_sale, q: "Can I return a Brompton if I change my mind?"}
+  - {stage: after_sale, q: "Where can I get my Brompton serviced in the UK?"}
+  - {stage: after_sale, q: "Are Brompton parts and accessories covered by the warranty?"}
+
+# --- The report: how wrong claims map to fixes ----------------------------------------
+# Each wrong claim is sorted into one cause by simple, readable rules (first match wins).
+# Each cause points at the fix that addresses it. A DEPT® strategist reviews the result.
+causes:
+  - id: retired_name
+    label: "Old model name presented as current"
+    match: 'C[- ]Line (Urban|Explore|Utility)|\bM[36]L\b|\bS[26]L\b|\bH6L\b|M[- ]type|S[- ]type|Superlight'
+    fix: sources
+  - id: gearing
+    label: "Old gearing sold as new (2- or 6-speed)"
+    match: '\b[26][- ]speed'
+    fix: sources
+  - id: warranty
+    label: "Warranty or returns"
+    match: 'warrant|guarantee|return'
+    fix: website
+  - id: price
+    label: "Price"
+    match: '£|\$|price|cost'
+    fix: truth
+  - id: other
+    label: "Other product facts (check by hand)"
+    match: '.'
+    fix: review   # no fix until a strategist has checked them: the AI judge is least reliable here
+
+# Questions where Brompton should be named but often isn't: they trigger the content fix.
+visibility_gap_below_pct: 50
+
+fixes:
+  - id: truth
+    title: "One source of product truth"
+    what: "One price per bike everywhere, fed to Google Merchant Center and ChatGPT shopping from one product source, with model year and new or refurbished marked."
+    teams: "Commerce · Tech and data"
+  - id: website
+    title: "A website AI can read"
+    what: "Prices visible in the page HTML, old URLs redirected to current names, one warranty message on the banner, warranty page and terms."
+    teams: "SEO · Tech · Brand"
+  - id: sources
+    title: "Win the sources Brompton can't edit"
+    what: "Dealers get current names and prices through Brompton's trade portal. eBay and Gumtree can't be edited, so an 'older models explained' page and Brompton Renewed give AI a better source for second-hand questions."
+    teams: "Commerce · PR · retail partners"
+  - id: content
+    title: "Answer what people ask"
+    what: "Plain answers to the questions where Brompton is missing: trains, the Tube, Eurostar, whether folding bikes are worth it."
+    teams: "Content · customer care"
+
+# Problems found on brompton.com itself (our audit, 28 Nov 2026), each with the fix it feeds.
+site_findings:
+  - text: "The line comparison table on brompton.com/bikes says P Line 'From £2,599' and T Line 'From £5,099'; the shop and homepage start them at £2,399 and £4,549."
+    fix: truth
+  - text: "Category pages (/c/bikes, /c/bikes/a-line, /c/bikes/c-line) show no prices or structured data in their HTML; prices load later by script."
+    fix: website
+  - text: "Old spec names survive in product URLs: /t-line-urban-23 sells 'T Line - 4-speed', /t-line-one-23 'T Line - 1-speed'."
+    fix: website
+  - text: "Every page's banner says '7-year frame warranty'; the warranty page says 7 years only if the bike is registered, otherwise 2."
+    fix: website
+
+limits:
+  - "3 runs per question; published guidance recommends 7 or more, so treat stage numbers as ranges."
+  - "Answers come from the assistants' APIs (Claude Haiku 5.5, gpt-5-mini, Gemini 3.8 Flash), not the consumer apps, which add memory and personalisation."
+  - "An AI judge checks the claims. Scoring the same answers twice agreed 100% on mentions and 85% on wrong claims, so a strategist reviews every wrong claim."
+  - "Web search fees are billed per search and are not in the cost shown."
+  - "Reddit and Google's 'People also ask' couldn't be reached by the research tools; check them by hand before fixing the question set."
+
+# The worked example shown in the report's summary.
+report_example:
+  question: "What's the cheapest Brompton you can buy new?"
+  correct_pattern: '\bA[- ]Line\b'
+  correct_label: "Names the A Line"
+  right_answer: "the A Line, £999 (brompton.com, 28 Nov 2026)"

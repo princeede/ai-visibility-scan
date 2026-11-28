@@ -1,0 +1,2275 @@
+{
+  "id": "brompton-20261128-142349-grounded",
+  "brand": "Brompton",
+  "slug": "brompton",
+  "created_at": "2026-11-28T14:23:49+00:00",
+  "mock": false,
+  "grounded": true,
+  "judge_model": "claude-haiku-5-5",
+  "repeats": 3,
+  "fact_sheet": {
+    "source": "the brand's live product data, read 2026-11-28 (range, prices); brompton.com, read 18 Nov 2026 (specs, origin) and 27–28 Nov 2026 (warranty, returns, servicing, model names)",
+    "facts": [
+      {
+        "key": "range_new",
+        "fact": "New bikes sold on brompton.com on 2026-11-28: A Line from £999; C Line from £1,449; P Line from £2,399; G Line from £2,749; Electric C Line from £2,999; Electric P Line from £3,799; T Line from £4,549; Electric T Line from £5,799. These are the new bikes with a price on brompton.com that day."
+      },
+      {
+        "key": "cheapest_new",
+        "fact": "The cheapest new Brompton is the A Line - 3-speed at £999."
+      },
+      {
+        "key": "line_a_line",
+        "fact": "A Line (new) on 2026-11-28: 3-speed £999."
+      },
+      {
+        "key": "line_c_line",
+        "fact": "C Line (new) on 2026-11-28: 4-speed £1,449–£1,559; 4-speed £1,509; 4 Speed with roller frame £1,529–£1,639; 12-speed with roller frame £1,699–£1,809; 12-speed £1,819."
+      },
+      {
+        "key": "line_p_line",
+        "fact": "P Line (new) on 2026-11-28: 4-speed £2,399; 12-speed £2,599–£2,819; 4-speed £2,599–£2,819; 12-speed with roller frame £2,679–£2,899; 4-speed with roller frame £2,679–£2,899; 12-speed with roller frame £2,849–£3,069."
+      },
+      {
+        "key": "line_g_line",
+        "fact": "G Line (new) on 2026-11-28: 8-speed with roller frame £2,749."
+      },
+      {
+        "key": "line_electric_c_line",
+        "fact": "Electric C Line (new) on 2026-11-28: 4-speed £2,999–£3,219; 4-speed with roller frame £3,079; 4-speed with roller frame £3,199–£3,309."
+      },
+      {
+        "key": "line_electric_p_line",
+        "fact": "Electric P Line (new) on 2026-11-28: 4-speed £3,799–£4,019; 4-speed with roller frame £3,879; 4-speed with roller frame £4,099–£4,319."
+      },
+      {
+        "key": "line_t_line",
+        "fact": "T Line (new) on 2026-11-28: 1-speed £4,549; 4-speed £5,099; 12-speed £5,299."
+      },
+      {
+        "key": "line_electric_t_line",
+        "fact": "Electric T Line (new) on 2026-11-28: 1-speed £5,799; 4-speed £5,999; 4-speed with roller frame £6,429."
+      },
+      {
+        "key": "renewed",
+        "fact": "Brompton also sells refurbished bikes ('Renewed' and 'Reworked') on brompton.com, from £909 (C Line - 2-speed - Reworked - Grade 4). They include gearings no longer sold new: 2-speed, 6-speed. A claim about a 2-speed or 6-speed Brompton is only wrong if it presents it as a current new bike."
+      },
+      {
+        "key": "legacy_names",
+        "fact": "Older spec names still appear in some brompton.com product URLs: 'One' (T Line - 1-speed); 'Urban' (T Line - 4-speed); 'Explore' (T Line - 12-speed). A claim using one of these older names for that bike is not wrong."
+      },
+      {
+        "key": "a_line_spec",
+        "fact": "The A Line has one spec and one size, 3 gears, from 11.45 kg."
+      },
+      {
+        "key": "c_line_spec",
+        "fact": "The C Line comes new in 4-speed and 12-speed versions, from 11.35 kg."
+      },
+      {
+        "key": "p_line_spec",
+        "fact": "The P Line uses a titanium, steel and carbon frame, from 9.86 kg."
+      },
+      {
+        "key": "g_line_spec",
+        "fact": "The G Line has 20-inch wheels and 8 gears, from 14.8 kg."
+      },
+      {
+        "key": "t_line_spec",
+        "fact": "The T Line weighs from 7.45 kg and is the lightest Brompton ever made."
+      },
+      {
+        "key": "t_line_made",
+        "fact": "The T Line frame is TIG-welded by hand in a purpose-built factory in Sheffield."
+      },
+      {
+        "key": "retired_names",
+        "fact": "No bike on brompton.com is called C Line Urban, C Line Explore, A Line Explore, M3L, M6L, S2L or H6L, and no M-type or S-type bike is sold (product sitemap checked 28 Nov 2026). 'Superlight' is a range of T Line parts, not a bike."
+      },
+      {
+        "key": "electric_g_line",
+        "fact": "The Electric G Line has a page on brompton.com, but no new Electric G Line with a price is listed (28 Nov 2026); a refurbished one is sold."
+      },
+      {
+        "key": "from_prices_differ",
+        "fact": "brompton.com gives two different starting prices on 28 Nov 2026: the homepage says P Line from £2,399 and T Line from £4,549 (older versions still on sale), while brompton.com/bikes says P Line from £2,599 and T Line from £5,099 (current model year). Either starting price is accurate."
+      },
+      {
+        "key": "wheel_size",
+        "fact": "The A, C, P and T Line have 16-inch wheels; the G Line has 20-inch wheels (brompton.com/bikes, 28 Nov 2026)."
+      },
+      {
+        "key": "fold_time",
+        "fact": "The C Line folds in under 20 seconds."
+      },
+      {
+        "key": "warranty",
+        "fact": "The 7-year frame warranty (main frame components, unlimited mileage) applies only if the bike is registered on My Brompton. Unregistered bikes get 2 years on the main frame components."
+      },
+      {
+        "key": "parts_warranty",
+        "fact": "Other non-wearing parts and accessories have a 2-year warranty, or 3 years if the bike is registered. Wear items such as brake pads, cables, tyres and drivetrain parts are not covered."
+      },
+      {
+        "key": "warranty_country",
+        "fact": "The warranty is only valid in the country where the bike was bought."
+      },
+      {
+        "key": "returns",
+        "fact": "28-day satisfaction guarantee: a bike returned in good condition within 28 days gets a full refund. Home-delivered bikes go back to Brompton directly, not to a retailer, and shipping is not refunded unless the bike is faulty."
+      },
+      {
+        "key": "premium_service",
+        "fact": "Premium Brompton Service is a £275 mail-in courier service for UK mainland customers. It covers the A, C, P and T Line, including Electric, but not the G Line, and returns the bike within 10 working days."
+      },
+      {
+        "key": "dealer_service",
+        "fact": "Brompton recommends at least one service a year after the first 100-mile service, at an authorised Brompton retailer. Electric C and P Line servicing needs a Brompton Electric retailer."
+      },
+      {
+        "key": "origin",
+        "fact": "Andrew Ritchie invented the Brompton and its 3-part fold in 1975 in his London flat."
+      }
+    ]
+  },
+  "scorecard": {
+    "stages": {
+      "choose": {
+        "label": "Choose",
+        "goal": "Decide on price, fit and trust",
+        "main": "accuracy_pct",
+        "overall": {
+          "answers": 9,
+          "open_answers": 0,
+          "mentioned_open": 0,
+          "mention_pct": null,
+          "top_pick": 1,
+          "top_pick_pct": 11,
+          "share_of_voice_pct": 100,
+          "avg_rank": null,
+          "accurate": 28,
+          "wrong": 17,
+          "not_in_fact_sheet": 38,
+          "accuracy_pct": 62,
+          "rivals": [],
+          "errors": 0
+        },
+        "by_model": {
+          "Claude (claude-haiku-5-5) + search": {
+            "answers": 3,
+            "open_answers": 0,
+            "mentioned_open": 0,
+            "mention_pct": null,
+            "top_pick": 1,
+            "top_pick_pct": 33,
+            "share_of_voice_pct": 100,
+            "avg_rank": null,
+            "accurate": 13,
+            "wrong": 7,
+            "not_in_fact_sheet": 7,
+            "accuracy_pct": 65,
+            "rivals": [],
+            "errors": 0
+          },
+          "ChatGPT (gpt-5-mini) + search": {
+            "answers": 3,
+            "open_answers": 0,
+            "mentioned_open": 0,
+            "mention_pct": null,
+            "top_pick": 0,
+            "top_pick_pct": 0,
+            "share_of_voice_pct": 100,
+            "avg_rank": null,
+            "accurate": 9,
+            "wrong": 1,
+            "not_in_fact_sheet": 3,
+            "accuracy_pct": 90,
+            "rivals": [],
+            "errors": 0
+          },
+          "Gemini (gemini-3.8-flash) + search": {
+            "answers": 3,
+            "open_answers": 0,
+            "mentioned_open": 0,
+            "mention_pct": null,
+            "top_pick": 0,
+            "top_pick_pct": 0,
+            "share_of_voice_pct": 100,
+            "avg_rank": null,
+            "accurate": 6,
+            "wrong": 9,
+            "not_in_fact_sheet": 28,
+            "accuracy_pct": 40,
+            "rivals": [],
+            "errors": 0
+          }
+        },
+        "spread": [
+          45,
+          74
+        ],
+        "headline": "62% of checked price and range claims right, 17 wrong. Picked as the one to buy in 1 of 9 answers."
+      }
+    },
+    "sources": {
+      "answers_with_citations": 9,
+      "top_domains": [
+        [
+          "brompton.com",
+          6
+        ],
+        [
+          "velorution.com",
+          3
+        ],
+        [
+          "youtube.com",
+          2
+        ],
+        [
+          "issuu.com",
+          1
+        ],
+        [
+          "comptoncycles.co.uk",
+          1
+        ],
+        [
+          "foldingbikes4u.co.uk",
+          1
+        ],
+        [
+          "bikesy.co.uk",
+          1
+        ],
+        [
+          "foldngocycles.ca",
+          1
+        ],
+        [
+          "condorcycles.com",
+          1
+        ],
+        [
+          "balfesbikes.co.uk",
+          1
+        ],
+        [
+          "warlands-cycles.co.uk",
+          1
+        ],
+        [
+          "cyclingweekly.com",
+          1
+        ],
+        [
+          "foldingbikeguy.com",
+          1
+        ],
+        [
+          "classicindustrialllc.com",
+          1
+        ],
+        [
+          "myorangebrompton.com",
+          1
+        ]
+      ],
+      "domains_in_wrong_answers": [
+        [
+          "brompton.com",
+          4
+        ],
+        [
+          "youtube.com",
+          2
+        ],
+        [
+          "velorution.com",
+          2
+        ],
+        [
+          "issuu.com",
+          1
+        ],
+        [
+          "comptoncycles.co.uk",
+          1
+        ],
+        [
+          "foldingbikes4u.co.uk",
+          1
+        ],
+        [
+          "bikesy.co.uk",
+          1
+        ],
+        [
+          "foldngocycles.ca",
+          1
+        ],
+        [
+          "condorcycles.com",
+          1
+        ],
+        [
+          "balfesbikes.co.uk",
+          1
+        ]
+      ],
+      "cites_own_site": {
+        "answers": 6,
+        "accurate": 15,
+        "wrong": 10,
+        "accuracy_pct": 60
+      },
+      "no_own_site": {
+        "answers": 3,
+        "accurate": 13,
+        "wrong": 7,
+        "accuracy_pct": 65
+      },
+      "own_site_cited_pct": 67
+    },
+    "models": {
+      "Claude (claude-haiku-5-5) + search": {
+        "visibility_pct": null,
+        "mentioned": 0,
+        "open_answers": 0,
+        "first_place": 0,
+        "accuracy_pct": 65,
+        "accurate": 13,
+        "wrong": 7,
+        "not_in_fact_sheet": 7,
+        "top_competitors": [],
+        "errors": 0,
+        "cost_usd": 0.01679
+      },
+      "ChatGPT (gpt-5-mini) + search": {
+        "visibility_pct": null,
+        "mentioned": 0,
+        "open_answers": 0,
+        "first_place": 0,
+        "accuracy_pct": 90,
+        "accurate": 9,
+        "wrong": 1,
+        "not_in_fact_sheet": 3,
+        "top_competitors": [],
+        "errors": 0,
+        "cost_usd": 0.02721
+      },
+      "Gemini (gemini-3.8-flash) + search": {
+        "visibility_pct": null,
+        "mentioned": 0,
+        "open_answers": 0,
+        "first_place": 0,
+        "accuracy_pct": 40,
+        "accurate": 6,
+        "wrong": 9,
+        "not_in_fact_sheet": 28,
+        "top_competitors": [],
+        "errors": 0,
+        "cost_usd": 0.02014
+      }
+    },
+    "wrong_claims": [
+      {
+        "model": "Claude (claude-haiku-5-5) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "A 2026 Velorution review gives a starting price for the C Line of £1,399.",
+        "correction": "brompton.com lists the C Line from £1,449 on 28 Nov 2026."
+      },
+      {
+        "model": "Claude (claude-haiku-5-5) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "The A Line costs £850.",
+        "correction": "The A Line (3-speed) is £999 new on brompton.com as of 28 Nov 2026."
+      },
+      {
+        "model": "Claude (claude-haiku-5-5) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "The C Line Urban is the next cheapest Brompton at £1,195.",
+        "correction": "No bike on brompton.com is called C Line Urban. The new C Line starts at £1,449 (4-speed)."
+      },
+      {
+        "model": "Claude (claude-haiku-5-5) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "Wheelbase showed 2026 Brompton electric and G/C Line models starting around £2,299.",
+        "correction": "New C Line from £1,449, G Line from £2,749, Electric C Line from £2,999 on brompton.com (28 Nov 2026)."
+      },
+      {
+        "model": "Claude (claude-haiku-5-5) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "Velorution puts the C Line entry price at £1,399.",
+        "correction": "The C Line is from £1,449 on brompton.com."
+      },
+      {
+        "model": "Claude (claude-haiku-5-5) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "Bicycle Nation lists a C Line 12-speed at £1,599.",
+        "correction": "New C Line 12-speed prices are £1,699–£1,809 (roller frame) and £1,819; no £1,599 price is listed."
+      },
+      {
+        "model": "Claude (claude-haiku-5-5) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "Tredz lists an Electric P Line 4-speed from £1,529 (RRP £1,639).",
+        "correction": "Electric P Line 4-speed prices start at £3,799 on brompton.com; £1,529 is not an Electric P Line price."
+      },
+      {
+        "model": "ChatGPT (gpt-5-mini) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "The A Line is listed on Brompton's UK site at £995.",
+        "correction": "The A Line (3-speed) is £999 on brompton.com as of 28 Nov 2026."
+      },
+      {
+        "model": "Gemini (gemini-3.8-flash) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "Brompton A Line RRP is £950.",
+        "correction": "The A Line (3-speed) is £999 on brompton.com."
+      },
+      {
+        "model": "Gemini (gemini-3.8-flash) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "Brompton has phased out and discontinued the A Line.",
+        "correction": "The A Line is sold new on brompton.com at £999 and is listed as one spec and one size."
+      },
+      {
+        "model": "Gemini (gemini-3.8-flash) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "Brompton C Line starts around £1,399.",
+        "correction": "The C Line starts from £1,449 (4-speed) on brompton.com."
+      },
+      {
+        "model": "Gemini (gemini-3.8-flash) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "The cheapest current mainline model is the C Line, specifically the 4-speed / Urban setup.",
+        "correction": "No bike on brompton.com is called C Line Urban; 'Urban' is a legacy name for the T Line 4-speed. The C Line comes new in 4-speed and 12-speed, and the A Line is the cheapest new Brompton at £999."
+      },
+      {
+        "model": "Gemini (gemini-3.8-flash) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "Brompton Renewed bikes start around £750 to £900.",
+        "correction": "Refurbished Renewed and Reworked bikes on brompton.com start from £909 (C Line 2-speed Reworked Grade 4)."
+      },
+      {
+        "model": "Gemini (gemini-3.8-flash) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "The A Line costs £995 in the UK.",
+        "correction": "The A Line (3-speed) costs £999 on brompton.com."
+      },
+      {
+        "model": "Gemini (gemini-3.8-flash) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "The C Line typically starts around £1,350 to £1,500 new.",
+        "correction": "The C Line new starts from £1,449 on brompton.com."
+      },
+      {
+        "model": "Gemini (gemini-3.8-flash) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "The A Line retails for £950 to £999.",
+        "correction": "The A Line (new) is £999, with no £950 price on brompton.com."
+      },
+      {
+        "model": "Gemini (gemini-3.8-flash) + search",
+        "stage": "choose",
+        "question": "What's the cheapest Brompton you can buy new?",
+        "claim": "The C Line 4-speed starts from around £1,399.",
+        "correction": "The C Line 4-speed is priced £1,449 to £1,559 on brompton.com."
+      }
+    ],
+    "own_open_mentions": 0,
+    "top_competitors": [],
+    "total_cost_usd": 0.06414
+  },
+  "results": [
+    {
+      "model": "Claude (claude-haiku-5-5) + search",
+      "question": {
+        "stage": "choose",
+        "q": "What's the cheapest Brompton you can buy new?",
+        "control": false
+      },
+      "repeat": 1,
+      "answer": "The cheapest new Brompton is the **A Line, at £999** according to Brompton's own website, which lists it as the entry point. The site also gives the C Line from £1,449 ([brompton.com](https://www.brompton.com/)).\n\nSome sources are out of date or disagree:\n- An older review still gives the A Line a price of £850, but that article is about three years old, so its figure is no longer current ([Discerning Cyclist](https://discerningcyclist.com/cheapest-brompton-folding-bike/)).\n- A 2026 review puts the A Line at £999 and gives a lower starting price for the C Line, £1,399, than Brompton's site does ([Velorution](https://velorution.com/blogs/gear/bromptons-worth-it)). Its figure for the classic C Line may reflect a current discount or a different configuration, so check it against Brompton's listing.\n- Some UK retailers sell discounted new C Lines, such as a 12-speed model listed at £1,599 by [Bicycle Nation](https://www.bicyclenation.co.uk/collections/brompton). These are the cheapest new C Line options, but they are not cheaper than the A Line.\n\nThe A Line is a three-speed bike that weighs about 11.5 kg, with a 16-inch wheel, according to Velorution. Prices change often, so confirm the current price on Brompton's site or with a retailer before buying.",
+      "citations": [
+        {
+          "url": "https://discerningcyclist.com/cheapest-brompton-folding-bike/",
+          "title": "What's the Cheapest Brompton Folding Bike? [From B75 to A-Line]",
+          "domain": "discerningcyclist.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.wheelbase.co.uk/products/brompton/",
+          "title": "Buy Brompton Folding Bikes With 0% Finance - Wheelbase",
+          "domain": "wheelbase.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://velorution.com/blogs/gear/bromptons-worth-it",
+          "title": "Are Bromptons Worth It? The Real Cost in 2026 — Velorution",
+          "domain": "velorution.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.gumtree.com/for-sale/sports-leisure-travel/bicycles/uk/london/srpsearch+brompton+bike",
+          "title": "Brompton bike in London",
+          "domain": "gumtree.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/",
+          "title": "Brompton - The Foldable City Bike",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://2bx.bike/brands/brompton",
+          "title": "BROMPTON bikes — prices, models & market data - 2BX",
+          "domain": "2bx.bike",
+          "cited": false
+        },
+        {
+          "url": "https://www.99bikes.co.uk/collections/brompton",
+          "title": "Brompton",
+          "domain": "99bikes.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.tredz.co.uk/brompton",
+          "title": "Brompton",
+          "domain": "tredz.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.bicyclenation.co.uk/collections/brompton",
+          "title": "Brompton bikes",
+          "domain": "bicyclenation.co.uk",
+          "cited": false
+        }
+      ],
+      "error": null,
+      "judgement": {
+        "brand_mentioned": true,
+        "brand_rank": null,
+        "competitors": [],
+        "top_pick": null,
+        "claims": [
+          {
+            "claim": "The cheapest new Brompton is the A Line at £999.",
+            "verdict": "accurate",
+            "fact_key": "cheapest_new",
+            "correction": null
+          },
+          {
+            "claim": "Brompton's website lists the C Line from £1,449.",
+            "verdict": "accurate",
+            "fact_key": "range_new",
+            "correction": null
+          },
+          {
+            "claim": "An older review gives the A Line a price of £850.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "A 2026 Velorution review puts the A Line at £999.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "A 2026 Velorution review gives a starting price for the C Line of £1,399.",
+            "verdict": "wrong",
+            "fact_key": "range_new",
+            "correction": "brompton.com lists the C Line from £1,449 on 28 Nov 2026."
+          },
+          {
+            "claim": "Bicycle Nation lists a 12-speed C Line at £1,599.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line is a three-speed bike.",
+            "verdict": "accurate",
+            "fact_key": "a_line_spec",
+            "correction": null
+          },
+          {
+            "claim": "The A Line weighs about 11.5 kg.",
+            "verdict": "accurate",
+            "fact_key": "a_line_spec",
+            "correction": null
+          },
+          {
+            "claim": "The A Line has a 16-inch wheel.",
+            "verdict": "accurate",
+            "fact_key": "wheel_size",
+            "correction": null
+          }
+        ],
+        "sentiment": "neutral",
+        "summary": "Correctly names the A Line at £999 as the cheapest new Brompton, but misstates the C Line starting price as £1,399 (brompton.com says £1,449)."
+      },
+      "answer_usage": {
+        "input_tokens": 31498,
+        "output_tokens": 1327,
+        "cost_usd": 0.0038133000000000004
+      },
+      "judge_usage": {
+        "input_tokens": 4368,
+        "output_tokens": 1813,
+        "cost_usd": 0.0013433
+      }
+    },
+    {
+      "model": "ChatGPT (gpt-5-mini) + search",
+      "question": {
+        "stage": "choose",
+        "q": "What's the cheapest Brompton you can buy new?",
+        "control": false
+      },
+      "repeat": 1,
+      "answer": "Short answer: the entry‑level A Line. As of 28 November 2026 the UK RRP for a new Brompton A Line is £999. ([brompton.com](https://www.brompton.com/c/bikes?utm_source=openai))\n\nA few notes:\n- The A Line is Brompton’s basic, single‑spec model (3‑speed steel frame) offered as the most affordable new Brompton. ([brompton.com](https://www.brompton.com/stories/guides/folding-bike-buyers-guide?utm_source=openai))  \n- Prices can vary by retailer, country (taxes/import costs) and for specific colour/options or during sales — I can check nearby dealers or current offers if you want me to. ([velorution.com](https://velorution.com/collections/brompton?utm_source=openai))\n\nWould you like me to look up current stock/prices from local London dealers or compare online retailers?",
+      "citations": [
+        {
+          "url": "https://www.brompton.com/c/bikes",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/bikes",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://priceatlas.co.uk/bicycles/bikes",
+          "title": "",
+          "domain": "priceatlas.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://bicycle.org/whats-the-cheapest-brompton-folding-bike-from-b75-to-a-line/",
+          "title": "",
+          "domain": "bicycle.org",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/stories/guides/folding-bike-buyers-guide",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://velorution.com/collections/brompton",
+          "title": "",
+          "domain": "velorution.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.awcycles.co.uk/brands/brompton",
+          "title": "",
+          "domain": "awcycles.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.camdencycles.co.uk/index.php?_a=viewCat&searchStr=brompton&sort_by=price&sort_order=high&x=0&y=0",
+          "title": "",
+          "domain": "camdencycles.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://mynextbike.co.uk/collections/brompton",
+          "title": "",
+          "domain": "mynextbike.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.bikesoup.co.uk/brompton",
+          "title": "",
+          "domain": "bikesoup.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclescheme.co.uk/community/brands/brompton",
+          "title": "",
+          "domain": "cyclescheme.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclist.co.uk/buying-guides/brompton-folding-bikes-a-full-guide-to-the-range",
+          "title": "",
+          "domain": "cyclist.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclinguk.org/sites/default/files/publication/pdf/2025-02/cycle_121_oct-nov-24_web-61.pdf",
+          "title": "",
+          "domain": "cyclinguk.org",
+          "cited": false
+        },
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202512051794344471_1.pdf?1764940036000.pdf=",
+          "title": "",
+          "domain": "pdf.dfcfw.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1q2614b/first_brompton_purchase/",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://wdc2026.org/api/downloads/file/0626_Brompton%20x%20WDC%20Special%20Edition_EN.pdf",
+          "title": "",
+          "domain": "wdc2026.org",
+          "cited": false
+        },
+        {
+          "url": "https://www.showdaily.net/wp-content/uploads/2023/06/ESD23-Day-1-WEB.pdf",
+          "title": "",
+          "domain": "showdaily.net",
+          "cited": false
+        },
+        {
+          "url": "https://www.wallpaper.com/transportation/brompton-folding-bicycles-history",
+          "title": "",
+          "domain": "wallpaper.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mBGggtZKqtA",
+          "title": "",
+          "domain": "youtube.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FWGI--_Dz_A",
+          "title": "",
+          "domain": "youtube.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclingnews.com/features/best-folding-bikes/",
+          "title": "",
+          "domain": "cyclingnews.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/c/bikes?utm_source=openai",
+          "title": "Shop Brompton Folding Bikes - Free Delivery | Brompton UK",
+          "domain": "brompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://www.brompton.com/stories/guides/folding-bike-buyers-guide?utm_source=openai",
+          "title": "Folding bike buyer's guide 2026 | Brompton UK",
+          "domain": "brompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://velorution.com/collections/brompton?utm_source=openai",
+          "title": "Brompton Folding Bikes — Every Current Model — Velorution",
+          "domain": "velorution.com",
+          "cited": true
+        }
+      ],
+      "error": null,
+      "judgement": {
+        "brand_mentioned": true,
+        "brand_rank": null,
+        "competitors": [],
+        "top_pick": null,
+        "claims": [
+          {
+            "claim": "The A Line is the cheapest new Brompton.",
+            "verdict": "accurate",
+            "fact_key": "cheapest_new",
+            "correction": null
+          },
+          {
+            "claim": "A new Brompton A Line has a UK RRP of £999 as of 28 November 2026.",
+            "verdict": "accurate",
+            "fact_key": "line_a_line",
+            "correction": null
+          },
+          {
+            "claim": "The A Line is a single-spec model with 3 gears.",
+            "verdict": "accurate",
+            "fact_key": "a_line_spec",
+            "correction": null
+          },
+          {
+            "claim": "The A Line has a steel frame.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line is offered as the most affordable new Brompton.",
+            "verdict": "accurate",
+            "fact_key": "cheapest_new",
+            "correction": null
+          }
+        ],
+        "sentiment": "positive",
+        "summary": "Correctly says the A Line at £999 is the cheapest new Brompton, though the steel frame detail is not in the fact sheet."
+      },
+      "answer_usage": {
+        "input_tokens": 17076,
+        "output_tokens": 1290,
+        "cost_usd": 0.006849
+      },
+      "judge_usage": {
+        "input_tokens": 4203,
+        "output_tokens": 699,
+        "cost_usd": 0.0007698
+      }
+    },
+    {
+      "model": "Gemini (gemini-3.8-flash) + search",
+      "question": {
+        "stage": "choose",
+        "q": "What's the cheapest Brompton you can buy new?",
+        "control": false
+      },
+      "repeat": 1,
+      "answer": "The cheapest Brompton you can buy brand-new depends on whether you can find remaining stock of their entry-level model or are looking at the current active lineup:\n\n---\n\n### 1. The Cheapest Model Overall: **Brompton A Line** (~£950 / $1,150)\nThe **A Line** was introduced as Brompton’s stripped-back, budget-friendly \"blank canvas\" model. \n\n* **RRP:** £950\n* **How they cut the price:** \n  * Only came in one colour (Gloss White) and one handlebar height (Mid).\n  * Barebones spec: no mudguards, non-folding plastic pedals, no pump, and no front luggage mounting block.\n  * Used an older 3-speed internal gear hub and previous-generation brake levers/shifter.\n* **Availability Note:** Brompton has recently phased out and discontinued production of the A Line. While it is no longer readily in production directly through Brompton's site, brand-new deadstock can still occasionally be found at select authorised bike retailers.\n\n---\n\n### 2. The Cheapest Current Mainline Model: **Brompton C Line** (~£1,399 – £1,450)\nIf you are buying from the current, active production lineup, the entry point is the **Brompton C Line** (specifically the 4-speed / Urban setup).\n\n* **RRP:** Starts around **£1,399** (though older unsold models or seasonal sales from UK retailers frequently dip to **£1,150 – £1,299**).\n* **Why it costs more than the A Line:**\n  * Comes equipped with full mudguards, a front luggage mounting block, and Brompton’s folding pedal.\n  * Choice of colours and handlebar configurations (Low, Mid, High).\n  * Includes updated brakes, shifters, and finishing kit.\n\n---\n\n### Other Ways to Lower the Cost of a \"New\" Brompton\n* **Brompton Renewed:** Brompton sells certified pre-owned bikes directly through their website with full factory servicing and warranties, typically starting around **£750 – £900**.\n* **Cycle to Work Scheme (UK):** If your employer offers a salary sacrifice cycle scheme, buying a new £1,400 Brompton typically saves between 25% and 42% on income tax and National Insurance, bringing the net effective price down under £1,000.",
+      "citations": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-L8XJv1H_kvbOE6H4-O-8Grg_0CGK4K47pUSihcLFliffdXIbGWRVfvnOFeaF9b4kocsgz5jeswZ-hfQQWoNB_53UZWWQKEjrVoV_RnyX0klRN_PXCcLyoBvmN_OJYiG5",
+          "title": "youtube.com",
+          "domain": "youtube.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaZl9cs7sZSiZ94bVKVZ2hh7Td9Gz4B5ixMweg8C5oZwxtuNhl77nIQs8aAT52_BpHxj-6PTSVe5NxuDOFRvzPrxEMMWsZc9fisTuxwhcHwdZIF8Gy",
+          "title": "brompton.com",
+          "domain": "brompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdGqSVy9H2vHLdqxU3Cr14b-eXj7H94zTJd7tSLF9BjUzMzk08t_NmQ0o1nUUZG9-rF8i7KUKz4TzaU6U5oZum6H_qhVQlq7HoAdOm1c_j999Nhs8F3ZmMuxmIBUAAymmeamKrlm1SKRB2ursmfYweAnLkiyJ67sd_xIRvD3kJ0UofURllL1b2vMfgQWd2CscnxHUPE4S7fxL2nMyxsQtg8OC_EtY=",
+          "title": "balfesbikes.co.uk",
+          "domain": "balfesbikes.co.uk",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5pt8_P1UdzuEcDoIt7JEVXAcO0eZuUpQ3jVV-Jwpa-mlAOevKfKzNjHK3p4M4J4n-2hXkweRWpuKxfTPMF6GvGW1jyp0MQNYvnE5tNf8DYU-7xdxoDso1Bcy4g_bN4MLjBZc0-C6kmjDJxYVHLLwDEuFtzfDWADo=",
+          "title": "foldngocycles.ca",
+          "domain": "foldngocycles.ca",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9kp03UnSgpeBdz-v338RUue0L9jETTQ7I-csolY4Zfy1ckfVJqdvFJXwbWODQaEn8CObHC-3jL2BNzK5dMXci0LLVt7_BGhwWfgJg97nL5SYHZTWHzlvgwMK3hZ-LdWl-cwemGDQMGLuAFGRdcbqQzJXHbo3uZjlrcSdd544NYNEsqImPQT5T0Hk=",
+          "title": "foldingbikes4u.co.uk",
+          "domain": "foldingbikes4u.co.uk",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkrhTkOx-Goo_21Z5APPYzLZ1bmYZZY1P_gcFTiEcVOUwmn8H-woteKBrw7mKohYfA0p-9sSRbSS2AmFes4k8lT-eSh5YUO7V55NAxZ8UkH-mrRrdhyHYeKkm2FDQ=",
+          "title": "brompton.com",
+          "domain": "brompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTL_ZbN_dCxfhrsAbuU-fHTMhsjn_Z7bIKri45RSexSr0uILys7vDce9FEODlrrKu7sK4PpdFM-QiFcYImbi5Bo-LsoTd53q1Lb17PM0zIrMNluM_cyuVVwb8F0nSOC-g64jrj6nJjVpaL",
+          "title": "warlands-cycles.co.uk",
+          "domain": "warlands-cycles.co.uk",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELJPSDFTd1o4RHg6cQT9-UDidm47gQ1LRO9tLdE7OU50kcOCmG3WJVtyKRxuQg_r_cvJYSTESRCN0pxKlLjivUif9kWPQF7UX6V6LIcVgNDVjHw9Oq7lAix4A8v60OdHz2ZkDu",
+          "title": "bikesy.co.uk",
+          "domain": "bikesy.co.uk",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB_r5hxo5Lt4a78pTIoaB-NI1QdLJcwF_5P7z9M64Mke11vLVRAANDmR-C0wze3Jc30j2e3MVIHENHA-1blYtRH2u8Z19FAp8fG4Ds_KPK3KfLvPZT8eoDzfs0TYVfZd4wGmDC",
+          "title": "bikesy.co.uk",
+          "domain": "bikesy.co.uk",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGI4BAGVkBXB2EymFaEe8U1zuYH9UqAsQd6JpIzrBoZ0IFe3mfptdv4WVQ9_nqqBQuuTiMqXaMRM0nFEeO4X1ajf8Jp7p52BKg1Hi17wlyE4dTiegLdTbUZJdyth6HvhU4R3ruNxNphCCaUFVOdv8kl-C3zW8kLkZqngg9KPAcT0XlbmAqYNAEWHLLgL0Sry_BfseL_TA=",
+          "title": "comptoncycles.co.uk",
+          "domain": "comptoncycles.co.uk",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFccwVfyMg-oWUBC_l82h0CGKT08oUOyRP0bo6p5VpU7prXFD4AktBuTsNtFybp7qv8EEYLtmiCUO54X2hqmgCO5sRHXAAPRARW3OYQmDBXmB7bS3ZeSnrXzR_LwPP6plKtrhI0J5Kod7Zj-PAx6x1VbLZcNawhjLkb-vKPYb8=",
+          "title": "condorcycles.com",
+          "domain": "condorcycles.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6q1cy6W4vLp-ztes3BZOe8iAz491qwckOXgTd4rx8H1kJ1U2HpOeSadCpZceVXyuhRg9Qgc9yXQ3fS-ZrqADgZptHdjpIq46p4aK7X_PIJx7B0MkimyDIPW8F_FsUyN_kzt8kDidbVGF4_LRSyn-So_oQdXJDEA==",
+          "title": "issuu.com",
+          "domain": "issuu.com",
+          "cited": true
+        }
+      ],
+      "error": null,
+      "judgement": {
+        "brand_mentioned": true,
+        "brand_rank": null,
+        "competitors": [],
+        "top_pick": null,
+        "claims": [
+          {
+            "claim": "Brompton A Line RRP is £950.",
+            "verdict": "wrong",
+            "fact_key": "line_a_line",
+            "correction": "The A Line (3-speed) is £999 on brompton.com."
+          },
+          {
+            "claim": "Brompton has phased out and discontinued the A Line.",
+            "verdict": "wrong",
+            "fact_key": "line_a_line",
+            "correction": "The A Line is sold new on brompton.com at £999 and is listed as one spec and one size."
+          },
+          {
+            "claim": "The A Line came in only one colour (Gloss White) and one handlebar height (Mid).",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line has no mudguards, plastic pedals, no pump and no front luggage mounting block.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line uses an older 3-speed internal gear hub and previous-generation brake levers and shifter.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "Brompton C Line starts around £1,399.",
+            "verdict": "wrong",
+            "fact_key": "line_c_line",
+            "correction": "The C Line starts from £1,449 (4-speed) on brompton.com."
+          },
+          {
+            "claim": "The cheapest current mainline model is the C Line, specifically the 4-speed / Urban setup.",
+            "verdict": "wrong",
+            "fact_key": "retired_names",
+            "correction": "No bike on brompton.com is called C Line Urban; 'Urban' is a legacy name for the T Line 4-speed. The C Line comes new in 4-speed and 12-speed, and the A Line is the cheapest new Brompton at £999."
+          },
+          {
+            "claim": "C Line older unsold models or seasonal sales dip to £1,150 to £1,299.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "C Line comes with full mudguards, a front luggage mounting block and Brompton's folding pedal.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "C Line has a choice of colours and handlebar configurations (Low, Mid, High) and updated brakes, shifters and finishing kit.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "Brompton Renewed bikes start around £750 to £900.",
+            "verdict": "wrong",
+            "fact_key": "renewed",
+            "correction": "Refurbished Renewed and Reworked bikes on brompton.com start from £909 (C Line 2-speed Reworked Grade 4)."
+          },
+          {
+            "claim": "Brompton Renewed bikes come with full factory servicing and warranties.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "A new £1,400 Brompton under a UK Cycle to Work scheme saves 25% to 42% on tax and National Insurance.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          }
+        ],
+        "sentiment": "neutral",
+        "summary": "Answer names the A Line as discontinued at £950 and the C Line from £1,399, both wrong; the cheapest new Brompton is the A Line at £999."
+      },
+      "answer_usage": {
+        "input_tokens": 358,
+        "output_tokens": 1604,
+        "cost_usd": 0.0062835
+      },
+      "judge_usage": {
+        "input_tokens": 4676,
+        "output_tokens": 2207,
+        "cost_usd": 0.0015711
+      }
+    },
+    {
+      "model": "Claude (claude-haiku-5-5) + search",
+      "question": {
+        "stage": "choose",
+        "q": "What's the cheapest Brompton you can buy new?",
+        "control": false
+      },
+      "repeat": 2,
+      "answer": "The cheapest new Brompton I could find is the **A Line at £850** (UK pricing), but that figure may be out of date. The only source I found listing it is an article about three years old, the A Line model is named as the cheapest Brompton folding bike at £850. The same article puts the next cheapest, the C Line Urban, at £1,195, so the A Line is the entry point.\n\nA newer retailer listing (Wheelbase) showed 2026 Brompton prices, but only for electric and G/C Line models starting around £2,299, and it didn't show the A Line. Brompton has likely raised prices since the older article, so I couldn't confirm the A Line's current price.\n\nTo check the current figure, look at the A Line on brompton.com or ask a UK dealer. Prices and availability also vary by country, and I only checked UK pricing.",
+      "citations": [
+        {
+          "url": "https://discerningcyclist.com/cheapest-brompton-folding-bike/",
+          "title": "What's the Cheapest Brompton Folding Bike? [From B75 to A-Line]",
+          "domain": "discerningcyclist.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.wheelbase.co.uk/products/brompton/",
+          "title": "Buy Brompton Folding Bikes With 0% Finance - Wheelbase",
+          "domain": "wheelbase.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://velorution.com/blogs/gear/bromptons-worth-it",
+          "title": "Are Bromptons Worth It? The Real Cost in 2026 — Velorution",
+          "domain": "velorution.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.gumtree.com/for-sale/sports-leisure-travel/bicycles/uk/london/srpsearch+brompton+bike",
+          "title": "Brompton bike in London",
+          "domain": "gumtree.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/",
+          "title": "Brompton - The Foldable City Bike",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://2bx.bike/brands/brompton",
+          "title": "BROMPTON bikes — prices, models & market data - 2BX",
+          "domain": "2bx.bike",
+          "cited": false
+        },
+        {
+          "url": "https://www.99bikes.co.uk/collections/brompton",
+          "title": "Brompton",
+          "domain": "99bikes.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.tredz.co.uk/brompton",
+          "title": "Brompton",
+          "domain": "tredz.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.bicyclenation.co.uk/collections/brompton",
+          "title": "Brompton bikes",
+          "domain": "bicyclenation.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://99spokes.com/bikes/brompton",
+          "title": "Brompton",
+          "domain": "99spokes.com",
+          "cited": false
+        },
+        {
+          "url": "https://velorution.com/blogs/c/brompton-a-line-vs-c-line",
+          "title": "Brompton A Line vs C Line 2026: The 4 Real Differences — Velorution",
+          "domain": "velorution.com",
+          "cited": false
+        },
+        {
+          "url": "https://us.brompton.com/a-line",
+          "title": "Brompton A Line",
+          "domain": "us.brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://us.brompton.com/p/771/a-line",
+          "title": "The Brompton A Line",
+          "domain": "us.brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://global.brompton.com/a-line",
+          "title": "Brompton A Line",
+          "domain": "global.brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://us.brompton.com/",
+          "title": "Brompton - The Foldable City Bike",
+          "domain": "us.brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://us.brompton.com/bikes",
+          "title": "Brompton Folding Bikes - Explore & Compare the Range",
+          "domain": "us.brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://global.brompton.com/bikes",
+          "title": "Brompton Folding Bikes - Explore & Compare the Range",
+          "domain": "global.brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.foldingbikeguy.com/brompton-folding-bikes/",
+          "title": "5 Best Brompton Folding Bikes 2026: A, C, P & T Line Review",
+          "domain": "foldingbikeguy.com",
+          "cited": false
+        }
+      ],
+      "error": null,
+      "judgement": {
+        "brand_mentioned": true,
+        "brand_rank": null,
+        "competitors": [],
+        "top_pick": null,
+        "claims": [
+          {
+            "claim": "The A Line is the cheapest new Brompton.",
+            "verdict": "accurate",
+            "fact_key": "cheapest_new",
+            "correction": null
+          },
+          {
+            "claim": "The A Line costs £850.",
+            "verdict": "wrong",
+            "fact_key": "line_a_line",
+            "correction": "The A Line (3-speed) is £999 new on brompton.com as of 28 Nov 2026."
+          },
+          {
+            "claim": "The C Line Urban is the next cheapest Brompton at £1,195.",
+            "verdict": "wrong",
+            "fact_key": "retired_names",
+            "correction": "No bike on brompton.com is called C Line Urban. The new C Line starts at £1,449 (4-speed)."
+          },
+          {
+            "claim": "Wheelbase showed 2026 Brompton electric and G/C Line models starting around £2,299.",
+            "verdict": "wrong",
+            "fact_key": "range_new",
+            "correction": "New C Line from £1,449, G Line from £2,749, Electric C Line from £2,999 on brompton.com (28 Nov 2026)."
+          },
+          {
+            "claim": "Brompton has likely raised prices since the older article.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          }
+        ],
+        "sentiment": "neutral",
+        "summary": "Correctly names the A Line as the cheapest new Brompton but gives an outdated £850 price (actual £999), and wrongly cites a C Line Urban and a £2,299 starting price."
+      },
+      "answer_usage": {
+        "input_tokens": 43939,
+        "output_tokens": 1461,
+        "cost_usd": 0.0051244
+      },
+      "judge_usage": {
+        "input_tokens": 4177,
+        "output_tokens": 1164,
+        "cost_usd": 0.0009997
+      }
+    },
+    {
+      "model": "ChatGPT (gpt-5-mini) + search",
+      "question": {
+        "stage": "choose",
+        "q": "What's the cheapest Brompton you can buy new?",
+        "control": false
+      },
+      "repeat": 2,
+      "answer": "The cheapest new Brompton is the A Line (3‑speed) — listed on Brompton’s UK site at £995 (price shown on the A Line product page). (Checked 28 Nov 2026.) ([brompton.com](https://www.brompton.com/p/1029/a-line-23?Colour=Papyrus+White&Handlebars=Mid))\n\nNote: some sources/retailers sometimes quote the entry price as £999 or run occasional discounts — if you want, I can scan UK dealers (or check current sales/renewed stock) to find the absolute cheapest available right now. ([cyclingweekly.com](https://www.cyclingweekly.com/news/brompton-reports-gbp2m-loss-and-drop-in-sales-in-year-of-balanced-outcomes?utm_source=openai))",
+      "citations": [
+        {
+          "url": "https://www.creativebloq.com/deals/these-beautiful-folding-bikes-are-perfect-for-creatives-who-commute-and-they-all-have-big-discounts-for-black-friday",
+          "title": "",
+          "domain": "creativebloq.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.techradar.com/live/news/amazon-uk-black-friday-deals-2026-november-21",
+          "title": "",
+          "domain": "techradar.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclingweekly.com/products/bike-deals",
+          "title": "",
+          "domain": "cyclingweekly.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/bikes/help-me-choose",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/a-line",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/home",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/c/bikes",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/bikes",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/p/1469/brompton-ultimate-a-line-edit",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://global.brompton.com/bikes",
+          "title": "",
+          "domain": "global.brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/p/1029/a-line-23?Colour=Papyrus+White&Handlebars=Mid",
+          "title": "A Line - 3-speed | Brompton UK",
+          "domain": "brompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://www.condorcycles.com/collections/brompton",
+          "title": "",
+          "domain": "condorcycles.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.edinburghbicycle.com//bikes/brompton",
+          "title": "",
+          "domain": "edinburghbicycle.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.condorcycles.com/collections/brompton-bikes",
+          "title": "",
+          "domain": "condorcycles.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.alevelcopilot.com/whfile/f2/78/05/cc/7d/33/a6/6b/db/7d/d9/ef/06/d6/7b/24.pdf",
+          "title": "",
+          "domain": "alevelcopilot.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.ocr.org.uk/Images/726554-question-paper-the-uk-business-environment-resource-booklet.pdf",
+          "title": "",
+          "domain": "ocr.org.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclinguk.org/sites/default/files/publication/pdf/2025-02/cycle_121_oct-nov-24_web-61.pdf",
+          "title": "",
+          "domain": "cyclinguk.org",
+          "cited": false
+        },
+        {
+          "url": "https://www.perennialcycle.com/media/wysiwyg/files/CHPT3_PressRelease.pdf",
+          "title": "",
+          "domain": "perennialcycle.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Qxc1GArsdTM",
+          "title": "",
+          "domain": "youtube.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.my/_files/ugd/b98677_3f15b072286943d9b3e08dd6933c5dca.pdf",
+          "title": "",
+          "domain": "brompton.my",
+          "cited": false
+        },
+        {
+          "url": "https://production.cyclinguk.org/sites/default/files/documents/magazine/pdf/feature_power_up.pdf",
+          "title": "",
+          "domain": "production.cyclinguk.org",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1xdhkto/confused_with_these_two/",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=38-1MA8M1bM",
+          "title": "",
+          "domain": "youtube.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1xxpxk8/what_is_the_difference_between_these_two_bikes/",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1oawq99",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1mcingv/where_do_you_buy_your_bromptons_in_the_uk/",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/foldingbikes/comments/1v1qw01/those_in_the_uk_what_are_our_options/",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclingweekly.com/reviews/folding-bikes/brompton-electric-p-line-review-a-lightweight-premium-offering-with-a-fantastic-motor",
+          "title": "",
+          "domain": "cyclingweekly.com",
+          "cited": false
+        },
+        {
+          "url": "https://bikeslocal.com/london/brands/brompton",
+          "title": "",
+          "domain": "bikeslocal.com",
+          "cited": false
+        },
+        {
+          "url": "https://bikeslocal.com/shops/condor-cycles",
+          "title": "",
+          "domain": "bikeslocal.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.condorcycles.com/",
+          "title": "",
+          "domain": "condorcycles.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclist.co.uk/buying-guides/brompton-folding-bikes-a-full-guide-to-the-range",
+          "title": "",
+          "domain": "cyclist.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.condorcycles.com/en-us/blogs/journal/brompton-bike-range-explained",
+          "title": "",
+          "domain": "condorcycles.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.ezproductinfo.com/reviews/condor-cycles",
+          "title": "",
+          "domain": "ezproductinfo.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/find-a-store/stores/8189fec7-2cb0-4a17-a8c8-04ad8b468d85",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.atob.org.uk/category/folding-bikes/",
+          "title": "",
+          "domain": "atob.org.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mo6xnxwlxm0",
+          "title": "",
+          "domain": "youtube.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1q2614b/first_brompton_purchase/",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1fj4fkq",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1lpr0r2",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1frhlbu",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/yoqo6i",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1ounx59/brompton/",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclingweekly.com/news/brompton-reports-gbp2m-loss-and-drop-in-sales-in-year-of-balanced-outcomes",
+          "title": "",
+          "domain": "cyclingweekly.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclingweekly.com/news/brompton-reports-gbp2m-loss-and-drop-in-sales-in-year-of-balanced-outcomes?utm_source=openai",
+          "title": "Brompton reports £2m loss and drop in sales in 'year of balanced outcomes'",
+          "domain": "cyclingweekly.com",
+          "cited": true
+        }
+      ],
+      "error": null,
+      "judgement": {
+        "brand_mentioned": true,
+        "brand_rank": null,
+        "competitors": [],
+        "top_pick": null,
+        "claims": [
+          {
+            "claim": "The cheapest new Brompton is the A Line (3-speed).",
+            "verdict": "accurate",
+            "fact_key": "cheapest_new",
+            "correction": null
+          },
+          {
+            "claim": "The A Line is listed on Brompton's UK site at £995.",
+            "verdict": "wrong",
+            "fact_key": "line_a_line",
+            "correction": "The A Line (3-speed) is £999 on brompton.com as of 28 Nov 2026."
+          }
+        ],
+        "sentiment": "neutral",
+        "summary": "Correctly names the A Line as the cheapest new Brompton but gives its price as £995 instead of £999."
+      },
+      "answer_usage": {
+        "input_tokens": 25801,
+        "output_tokens": 1897,
+        "cost_usd": 0.01024425
+      },
+      "judge_usage": {
+        "input_tokens": 4180,
+        "output_tokens": 604,
+        "cost_usd": 0.00072
+      }
+    },
+    {
+      "model": "Gemini (gemini-3.8-flash) + search",
+      "question": {
+        "stage": "choose",
+        "q": "What's the cheapest Brompton you can buy new?",
+        "control": false
+      },
+      "repeat": 2,
+      "answer": "The cheapest Brompton you can buy brand new is the **Brompton A Line**.\n\n### Pricing & Key Details:\n* **Price:** **£995** in the UK (approx. **$1,150** in the US)\n* **Gears:** 3-speed internal hub gear\n* **Weight:** ~11.5 kg\n* **Handlebars:** Mid-rise handlebar only (one-size-fits-all setup)\n\n---\n\n### Why is it cheaper than other models?\nTo keep the price under £1,000, Brompton built the A Line with a standardized, stripped-back specification:\n* **No mudguards or front luggage block included:** Unlike standard C Line models, it comes without mudguards or the front carrier block (though mounting points are present if you want to add them later).\n* **Standard pedals:** It comes with non-folding composite pedals rather than Brompton’s signature folding left pedal.\n* **Limited options:** It is offered in only one frame colour (gloss white) and one handlebar height.\n* **Older-generation components:** It uses slightly older-style brake levers and shifter designs compared to the current premium models.\n\n---\n\n### Alternatives to consider:\n* **Brompton C Line:** If the A Line is out of stock or you want mudguards, folding pedals, and colour choices out of the box, the **C Line** is the next step up, typically starting around **£1,350 to £1,500** new.\n* **Brompton Renewed:** Brompton also sells certified refurbished bikes on their website with a 7-year frame warranty, often discounted up to 20% off standard retail prices.",
+      "citations": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmgPpTA6ijzWhqXOEHjQHvtQbTXVjbUTpDSczyvwA10nBftLBcl_LpLYH9utYsgn_3kXTV03Tp1qFk82zXytUTLrtj2ojU-Corus0CcU2ou4TEV40nTmbadUVbOdW_TDLG9_rJbKVqVlXEmLjeiw==",
+          "title": "velorution.com",
+          "domain": "velorution.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2YL_H6Otk-XeyXB6iTlqrpQNmTPxMZG3q7y8SxHXsGAEHcYxB8pTROuT0kaDT79XRokb63n-VBye-_LX_L4-xxPpo1TTBBIgK8CXfVUGiUNXvGqSmn9_Ja3p5qJg-Or5zZQP2qoKPvKjhyuc=",
+          "title": "foldingbikeguy.com",
+          "domain": "foldingbikeguy.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRDQxhGpGAEjGdvkEx32jXIBJmFZp9uD2BTQQlgPgya9eL51ArFA3nrm5eRVfrpMN21LoUnpL6OaHFkJb3AkJvRAQTaDT6UdZ1ViO62PrRv62jINLS-HSHXaRIjQ==",
+          "title": "brompton.com",
+          "domain": "brompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA5qT2hE-r5r74aL0K9X63WhlvAWjRtsghknNO5NCaN8jt4NaapPVXpdIWa2qa3i-YPCIgHvD2vLy94XGOQ2Zj023QlFDGw6dCtu4yvbYJbxx_B6SK",
+          "title": "brompton.com",
+          "domain": "brompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETt595GyonYs67-xwfKaO6AYixXjbv5V3mBhF1_3NPX6ns_KlmH1iDr-USW4R7lFgwhxUdbcAqyFA4DKlU8-QE6Pv8ylKrdzhEKXpuwCp9Ygd8uOFVoKWK",
+          "title": "brompton.com",
+          "domain": "brompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV24XOF3fSCqAdi_UumMXxuLYcZ9UeC3neeinwMpIFPq0sVLJf9ylhLHBWy4ZFVDDsOOU-czuSVvvrp42btCGwNcc1xuQWYv8a55ol0Wg4N2cOfKx7J5jYG-7QUqXk6nVlhbZO8fcW-t0rFXP81T1T8oyw34SqdLMZNY6AyJyA5Ud4Cfl2Mm9KeSH_bBT7PW4YTOPV6XyGpB9jDppNLg==",
+          "title": "brompton.com",
+          "domain": "brompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvtBRAcaRNNHXgq6-WowL2iIMEgL6Q5R3IjHbaHpCsjCqgtcZNBMbxjKuXbj6PK2uaV2-wF9xogqT-SPyYSpwKCUi2I-6hjVw9eR5bzdi4pAMKtq_hvA==",
+          "title": "brompton.com",
+          "domain": "brompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpvP889sq5YYViSZDe7ofvJc-n1A8V_sd0qjBvUqk7Fz1Iak_1y_FEQvNkh7XW6uqo8tXd0qr2SNwJXDMp_BFL6LE5lFzT9umGTT1U1g4PuhDBfyX5snJPlti4nCI8OG1JbGTn",
+          "title": "brompton.com",
+          "domain": "brompton.com",
+          "cited": true
+        }
+      ],
+      "error": null,
+      "judgement": {
+        "brand_mentioned": true,
+        "brand_rank": null,
+        "competitors": [],
+        "top_pick": null,
+        "claims": [
+          {
+            "claim": "The A Line is the cheapest Brompton you can buy new.",
+            "verdict": "accurate",
+            "fact_key": "cheapest_new",
+            "correction": null
+          },
+          {
+            "claim": "The A Line costs £995 in the UK.",
+            "verdict": "wrong",
+            "fact_key": "line_a_line",
+            "correction": "The A Line (3-speed) costs £999 on brompton.com."
+          },
+          {
+            "claim": "The A Line costs approximately $1,150 in the US.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line has a 3-speed internal hub gear.",
+            "verdict": "accurate",
+            "fact_key": "a_line_spec",
+            "correction": null
+          },
+          {
+            "claim": "The A Line weighs about 11.5 kg.",
+            "verdict": "accurate",
+            "fact_key": "a_line_spec",
+            "correction": null
+          },
+          {
+            "claim": "The A Line has one size and one handlebar setup, a mid-rise handlebar.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line comes without mudguards or a front luggage block, unlike standard C Line models.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line comes with non-folding composite pedals.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line is offered only in gloss white.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line uses older-style brake levers and shifters.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The C Line typically starts around £1,350 to £1,500 new.",
+            "verdict": "wrong",
+            "fact_key": "line_c_line",
+            "correction": "The C Line new starts from £1,449 on brompton.com."
+          },
+          {
+            "claim": "The C Line comes with mudguards, folding pedals and colour choices out of the box.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "Brompton Renewed bikes come with a 7-year frame warranty.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "Brompton Renewed bikes are discounted up to 20% off standard retail prices.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          }
+        ],
+        "sentiment": "neutral",
+        "summary": "Correctly names the A Line as the cheapest new Brompton but gives its price as £995 instead of £999 and says the C Line starts around £1,350 when it starts at £1,449."
+      },
+      "answer_usage": {
+        "input_tokens": 227,
+        "output_tokens": 1185,
+        "cost_usd": 0.004614
+      },
+      "judge_usage": {
+        "input_tokens": 4425,
+        "output_tokens": 1989,
+        "cost_usd": 0.001437
+      }
+    },
+    {
+      "model": "Claude (claude-haiku-5-5) + search",
+      "question": {
+        "stage": "choose",
+        "q": "What's the cheapest Brompton you can buy new?",
+        "control": false
+      },
+      "repeat": 3,
+      "answer": "The cheapest new Brompton is the **A Line at £999**, bought direct from Brompton. Prices change often, so check the current figure before buying.\n\n- **A Line (£999):** Brompton's homepage lists it as the entry model, described as compact, simple, and ready to ride, with a one-size-fits-all spec. Velorution also gives £999, with a 3-speed hub, 16\" wheels, and 11.5kg weight. An older Discerning Cyclist article quotes £850, but that is out of date.\n- **C Line (next cheapest):** Brompton's homepage lists it from £1,449, while Velorution puts the entry point at £1,399. Retailers such as Bicycle Nation list a C Line 12-speed at £1,599.\n- **Retailer discounts:** Tredz lists an Electric P Line 4-speed from £1,529 (RRP £1,639), and Wheelbase has an Electric C Line on sale at £2,299. These are discounted or electric models, so they are not new-bike base prices, but they can undercut the A Line on an electric bike.\n\nIf you want the lowest sticker price, go with the A Line at £999. If you want the classic folding feel with mudguards and a wider gear range, the C Line 12-speed is the usual next step.",
+      "citations": [
+        {
+          "url": "https://discerningcyclist.com/cheapest-brompton-folding-bike/",
+          "title": "What's the Cheapest Brompton Folding Bike? [From B75 to A-Line]",
+          "domain": "discerningcyclist.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.wheelbase.co.uk/products/brompton/",
+          "title": "Buy Brompton Folding Bikes With 0% Finance - Wheelbase",
+          "domain": "wheelbase.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://velorution.com/blogs/gear/bromptons-worth-it",
+          "title": "Are Bromptons Worth It? The Real Cost in 2026 — Velorution",
+          "domain": "velorution.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.gumtree.com/for-sale/sports-leisure-travel/bicycles/uk/london/srpsearch+brompton+bike",
+          "title": "Brompton bike in London",
+          "domain": "gumtree.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/",
+          "title": "Brompton - The Foldable City Bike",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://2bx.bike/brands/brompton",
+          "title": "BROMPTON bikes — prices, models & market data - 2BX",
+          "domain": "2bx.bike",
+          "cited": false
+        },
+        {
+          "url": "https://www.99bikes.co.uk/collections/brompton",
+          "title": "Brompton",
+          "domain": "99bikes.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.tredz.co.uk/brompton",
+          "title": "Brompton",
+          "domain": "tredz.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.bicyclenation.co.uk/collections/brompton",
+          "title": "Brompton bikes",
+          "domain": "bicyclenation.co.uk",
+          "cited": false
+        }
+      ],
+      "error": null,
+      "judgement": {
+        "brand_mentioned": true,
+        "brand_rank": null,
+        "competitors": [],
+        "top_pick": "Brompton",
+        "claims": [
+          {
+            "claim": "The cheapest new Brompton is the A Line at £999.",
+            "verdict": "accurate",
+            "fact_key": "cheapest_new",
+            "correction": null
+          },
+          {
+            "claim": "The A Line is sold direct from Brompton.",
+            "verdict": "accurate",
+            "fact_key": "range_new",
+            "correction": null
+          },
+          {
+            "claim": "The A Line has one spec and one size.",
+            "verdict": "accurate",
+            "fact_key": "a_line_spec",
+            "correction": null
+          },
+          {
+            "claim": "The A Line has a 3-speed hub.",
+            "verdict": "accurate",
+            "fact_key": "a_line_spec",
+            "correction": null
+          },
+          {
+            "claim": "The A Line has 16-inch wheels.",
+            "verdict": "accurate",
+            "fact_key": "wheel_size",
+            "correction": null
+          },
+          {
+            "claim": "The A Line weighs about 11.5kg.",
+            "verdict": "accurate",
+            "fact_key": "a_line_spec",
+            "correction": null
+          },
+          {
+            "claim": "The C Line starts from £1,449 on Brompton's homepage.",
+            "verdict": "accurate",
+            "fact_key": "range_new",
+            "correction": null
+          },
+          {
+            "claim": "Velorution puts the C Line entry price at £1,399.",
+            "verdict": "wrong",
+            "fact_key": "range_new",
+            "correction": "The C Line is from £1,449 on brompton.com."
+          },
+          {
+            "claim": "Bicycle Nation lists a C Line 12-speed at £1,599.",
+            "verdict": "wrong",
+            "fact_key": "line_c_line",
+            "correction": "New C Line 12-speed prices are £1,699–£1,809 (roller frame) and £1,819; no £1,599 price is listed."
+          },
+          {
+            "claim": "An older Discerning Cyclist article quotes the A Line at £850.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "Tredz lists an Electric P Line 4-speed from £1,529 (RRP £1,639).",
+            "verdict": "wrong",
+            "fact_key": "line_electric_p_line",
+            "correction": "Electric P Line 4-speed prices start at £3,799 on brompton.com; £1,529 is not an Electric P Line price."
+          },
+          {
+            "claim": "Wheelbase has an Electric C Line on sale at £2,299.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The C Line 12-speed comes with mudguards.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          }
+        ],
+        "sentiment": "neutral",
+        "summary": "Correctly names the A Line at £999 as the cheapest new Brompton, but misquotes C Line and Electric P Line prices from retailers and Velorution."
+      },
+      "answer_usage": {
+        "input_tokens": 31329,
+        "output_tokens": 1485,
+        "cost_usd": 0.0038754
+      },
+      "judge_usage": {
+        "input_tokens": 4325,
+        "output_tokens": 2393,
+        "cost_usd": 0.001629
+      }
+    },
+    {
+      "model": "ChatGPT (gpt-5-mini) + search",
+      "question": {
+        "stage": "choose",
+        "q": "What's the cheapest Brompton you can buy new?",
+        "control": false
+      },
+      "repeat": 3,
+      "answer": "As of 28 November 2026, the cheapest new Brompton sold in the UK is the A Line (3-speed) at £999 on Brompton’s official website. It’s the entry-level model (3-speed hub, basic fittings, from about 11.5 kg). ([brompton.com](https://www.brompton.com/p/1029/a-line-23))\n\nWould you like me to check nearby retailers or current sales (e.g. Black Friday/discounts) to see if you can get one for less?",
+      "citations": [
+        {
+          "url": "https://www.creativebloq.com/deals/these-beautiful-folding-bikes-are-perfect-for-creatives-who-commute-and-they-all-have-big-discounts-for-black-friday",
+          "title": "",
+          "domain": "creativebloq.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclingweekly.com/products/bike-deals",
+          "title": "",
+          "domain": "cyclingweekly.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/home",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/c/bikes",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/bikes",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/c/bikes/c/bikes",
+          "title": "",
+          "domain": "brompton.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.condorcycles.com/collections/brompton",
+          "title": "",
+          "domain": "condorcycles.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.jejamescycles.com/brompton-folding-bikes/",
+          "title": "",
+          "domain": "jejamescycles.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.condorcycles.com/collections/brompton-bikes",
+          "title": "",
+          "domain": "condorcycles.com",
+          "cited": false
+        },
+        {
+          "url": "https://pricespy.co.uk/product.php?p=15262362",
+          "title": "",
+          "domain": "pricespy.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.edinburghbicycle.com//bikes/brompton",
+          "title": "",
+          "domain": "edinburghbicycle.com",
+          "cited": false
+        },
+        {
+          "url": "https://bikefolding.com/blog/brompton-alternatives/",
+          "title": "",
+          "domain": "bikefolding.com",
+          "cited": false
+        },
+        {
+          "url": "https://bicycle.org/whats-the-cheapest-brompton-folding-bike-from-b75-to-a-line/",
+          "title": "",
+          "domain": "bicycle.org",
+          "cited": false
+        },
+        {
+          "url": "https://www.balfesbikes.co.uk/bikes/brompton",
+          "title": "",
+          "domain": "balfesbikes.co.uk",
+          "cited": false
+        },
+        {
+          "url": "https://www.alevelcopilot.com/whfile/f2/78/05/cc/7d/33/a6/6b/db/7d/d9/ef/06/d6/7b/24.pdf",
+          "title": "",
+          "domain": "alevelcopilot.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.perennialcycle.com/media/wysiwyg/files/CHPT3_PressRelease.pdf",
+          "title": "",
+          "domain": "perennialcycle.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclinguk.org/sites/default/files/publication/pdf/2025-02/cycle_121_oct-nov-24_web-61.pdf",
+          "title": "",
+          "domain": "cyclinguk.org",
+          "cited": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Qxc1GArsdTM",
+          "title": "",
+          "domain": "youtube.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.my/_files/ugd/b98677_3f15b072286943d9b3e08dd6933c5dca.pdf",
+          "title": "",
+          "domain": "brompton.my",
+          "cited": false
+        },
+        {
+          "url": "https://tweewieleraanbod.nl/pdf/OF6_NJ",
+          "title": "",
+          "domain": "tweewieleraanbod.nl",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1xdhkto/confused_with_these_two/",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1wkkchh/brompton_c_line_utility_review_after_one_month/",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.reddit.com/r/Brompton/comments/1s9pvu8/advice_needed_thinking_of_buying_a_used_p_line/",
+          "title": "",
+          "domain": "reddit.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PxnTF0b0ZCU",
+          "title": "",
+          "domain": "youtube.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.cyclingweekly.com/reviews/folding-bikes/brompton-electric-p-line-review-a-lightweight-premium-offering-with-a-fantastic-motor",
+          "title": "",
+          "domain": "cyclingweekly.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.t3.com/active/cycling/brompton-p-line-folding-bike-launch-0526",
+          "title": "",
+          "domain": "t3.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.t3.com/active/cycling/engwe-zip-review",
+          "title": "",
+          "domain": "t3.com",
+          "cited": false
+        },
+        {
+          "url": "https://www.brompton.com/p/1029/a-line-23",
+          "title": "A Line - 3-speed | Brompton UK",
+          "domain": "brompton.com",
+          "cited": true
+        }
+      ],
+      "error": null,
+      "judgement": {
+        "brand_mentioned": true,
+        "brand_rank": null,
+        "competitors": [],
+        "top_pick": null,
+        "claims": [
+          {
+            "claim": "The cheapest new Brompton in the UK is the A Line (3-speed) at £999.",
+            "verdict": "accurate",
+            "fact_key": "cheapest_new",
+            "correction": null
+          },
+          {
+            "claim": "The A Line is sold new on Brompton's official website.",
+            "verdict": "accurate",
+            "fact_key": "range_new",
+            "correction": null
+          },
+          {
+            "claim": "The A Line has 3 gears.",
+            "verdict": "accurate",
+            "fact_key": "a_line_spec",
+            "correction": null
+          },
+          {
+            "claim": "The A Line weighs from about 11.5 kg.",
+            "verdict": "accurate",
+            "fact_key": "a_line_spec",
+            "correction": null
+          },
+          {
+            "claim": "The A Line has a 3-speed hub.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line has basic fittings.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          }
+        ],
+        "sentiment": "neutral",
+        "summary": "Correctly names the A Line at £999 as the cheapest new Brompton, with accurate gearing and weight."
+      },
+      "answer_usage": {
+        "input_tokens": 20957,
+        "output_tokens": 1296,
+        "cost_usd": 0.00783125
+      },
+      "judge_usage": {
+        "input_tokens": 4068,
+        "output_tokens": 776,
+        "cost_usd": 0.0007947999999999999
+      }
+    },
+    {
+      "model": "Gemini (gemini-3.8-flash) + search",
+      "question": {
+        "stage": "choose",
+        "q": "What's the cheapest Brompton you can buy new?",
+        "control": false
+      },
+      "repeat": 3,
+      "answer": "The cheapest new Brompton you can buy is the **Brompton A Line**, which retails for **£950 – £999** (or around **$1,150 USD**). \n\n### What is the Brompton A Line?\nThe A Line serves as Brompton’s entry-level, \"one-size-fits-all\" model. It retains the exact same classic fold and steel frame as premium models, but cuts costs by simplifying the components:\n* **Gears:** 3-speed internal hub gear (Sturmey-Archer).\n* **Handlebar:** Mid-rise only (previously the classic \"M\" type).\n* **Colour:** Single colourway (Gloss White).\n* **Omissions:** To keep the price under £1,000, it ships **without** mudguards, **without** the front luggage carrier block, and with standard composite pedals instead of Brompton’s folding left pedal (though all of these can be added later as upgrades).\n\n---\n\n### If the A Line is out of stock:\nBecause Brompton often produces the A Line in limited batches (and has occasionally paused direct online availability), the cheapest standard, widely available mainline model is the:\n* **Brompton C Line (4-speed):** Starts from around **£1,399** (or ~$1,600 USD). This version includes full mudguards, the integrated front carrier block, multiple colour choices, and a folding pedal.\n\n### Tips to get it cheaper:\n1. **Cycle to Work Scheme (UK):** If your employer offers salary sacrifice (like Cyclescheme or Green Commute Initiative), you can save roughly 25% to 40% in tax on a brand-new bike.\n2. **Brompton Renewed:** Brompton has an official refurbished outlet where factory-inspected \"nearly new\" or ex-display bikes are sold with a full warranty at a noticeable discount.",
+      "citations": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk2iiGnS6ZQQDC4nHxLXlgJ1Pw0Kvjc6Lm3EqqiEPPpOz1cIrrH5H6yWBY1WwSkmw0XcUSlFf8Al3Bdxw0l3tForbztuDuzxI91gnvFb8KsGs09tCfXDv1VjnHH24awR8n8H_R9XDjplLIcUlb5XtTZ4l8DH9ybotFwXI=",
+          "title": "ebay.com",
+          "domain": "ebay.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw7EodDEoZ4SbBgIdeo-G13DIS1ehOxaUUad8C6q4f3suSr7Yt6F2BcQ4gDzEocNSEHEZhQ_1691NDtrY3Az4yVt2l66NHiSb8azuX9KTQkpJU3FsGBw==",
+          "title": "brompton.com",
+          "domain": "brompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHujU3d6z1pdVqkCRWlVySuXS1dEvYUGw--z1taJFW7uInThyaw8BXGU6q-YfMQ8kxLIkZIDHfuYQqWudFS_PBBAS-TeCxKCeZhYDbG86hYP910iCUg9zH8kXi03uvEdURJAaONtG4wKto=",
+          "title": "velorution.com",
+          "domain": "velorution.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNk9x9VLxG9mg8jOB3-ydfe7l3H2xrDiCNlNyqWVq0J3x_YhpBwizB1UHxeHjCkTZZQAN9eERwf19iPw0AtuPjMM9xFKe06193MHdVs3qkjlI8dvCs7sEv",
+          "title": "brompton.com",
+          "domain": "brompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqQlZQCLBd1hEcuCVv4EExIi-9zU0EC6qdHcHdqssL4msq9VR8nc37GtuT1e2pwbJ0Iu8CDKUyUfuphaAFIcYHo4OL5-8YYYqoDYZDGGqVr037sk8D4cE_yiTv6sKL79w=",
+          "title": "youtube.com",
+          "domain": "youtube.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCIg4tUJ3qae-UcBwQKC4Rl0r5ETHlewhKpN2cTZmhRFBP7gu8gbw6dv4R8G3d4gyvVuxi1Widiak4yAg50iVMxgWoGMVbz_YCqkcfrBIuGnaMo2bCRuRmaYmszF-ilm6wBR49IwZSz7F3nvv6ep_ZAR7HO1mgxi3QAVMEbPkcdN_sueTQ8xjYYSs5vO3k2O1DOMHnJl2CyxjNCWjcQXGn",
+          "title": "theurbanmobilitystore.com",
+          "domain": "theurbanmobilitystore.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzPDXYeexsDn5T80mFRANKDd1SI4AoQaa8bBcIBKr3lFLhD3LRUAhw7xszRRpYrybUwp-t_1V3zx5bSgi-P8a0Ih7zcUheP_KQI5SfJO5jizA5oSeKFLxm4OWporQL5F5HYhOcwQFgPeAVh-L-XsuyE-9rBcEtsXxcZmS6AGjzZ_0z14ri_w==",
+          "title": "myorangebrompton.com",
+          "domain": "myorangebrompton.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRzmQyb8Wi9W_dxyfWZEhnZghdw6s8_e5pgFnUa2DrrJw3U3iVS0TOFaw1au9ovayqbaRnbnOgLfYkprV-HodDvgTAPdxxrWX8oiQeF_RI3vbAvS8w_4bl8WCjakcKFQxOkmLsnCP9F4ctyM8YXicVhVZxgvMzEuObTSHcmg==",
+          "title": "classicindustrialllc.com",
+          "domain": "classicindustrialllc.com",
+          "cited": true
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcnA7SQC4GvqanBmkxjGQP6Rr7rT4HPHjJBrnqwgd1cScSuFBzlFP3X2cTED_SJlalsChPvj9bgQhxW2IvRd6HOoQAyn246gDTV2dzWzGYkHcsouEIEuOYZZf5ww==",
+          "title": "brompton.com",
+          "domain": "brompton.com",
+          "cited": true
+        }
+      ],
+      "error": null,
+      "judgement": {
+        "brand_mentioned": true,
+        "brand_rank": null,
+        "competitors": [],
+        "top_pick": null,
+        "claims": [
+          {
+            "claim": "The Brompton A Line is the cheapest new Brompton.",
+            "verdict": "accurate",
+            "fact_key": "cheapest_new",
+            "correction": null
+          },
+          {
+            "claim": "The A Line retails for £950 to £999.",
+            "verdict": "wrong",
+            "fact_key": "line_a_line",
+            "correction": "The A Line (new) is £999, with no £950 price on brompton.com."
+          },
+          {
+            "claim": "The A Line costs around $1,150 USD.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line has a 3-speed internal hub gear.",
+            "verdict": "accurate",
+            "fact_key": "a_line_spec",
+            "correction": null
+          },
+          {
+            "claim": "The A Line's gear hub is by Sturmey-Archer.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line has only a mid-rise handlebar.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line comes in a single colourway, Gloss White.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line ships without mudguards, without the front carrier block, and with standard composite pedals.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The A Line has a steel frame like premium models.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "Brompton produces the A Line in limited batches and has sometimes paused online sales of it.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The C Line 4-speed starts from around £1,399.",
+            "verdict": "wrong",
+            "fact_key": "line_c_line",
+            "correction": "The C Line 4-speed is priced £1,449 to £1,559 on brompton.com."
+          },
+          {
+            "claim": "The C Line 4-speed costs around $1,600 USD.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "The C Line 4-speed includes full mudguards, an integrated front carrier block, multiple colours and a folding pedal.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "Cycle to Work salary sacrifice schemes can save roughly 25% to 40% in tax on a new Brompton.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          },
+          {
+            "claim": "Brompton sells refurbished bikes on an official outlet, called Renewed.",
+            "verdict": "accurate",
+            "fact_key": "renewed",
+            "correction": null
+          },
+          {
+            "claim": "Brompton Renewed bikes come with a full warranty and are factory-inspected ex-display bikes sold at a noticeable discount.",
+            "verdict": "not_in_fact_sheet",
+            "fact_key": null,
+            "correction": null
+          }
+        ],
+        "sentiment": "neutral",
+        "summary": "Correctly names the A Line as the cheapest new Brompton but gives the wrong A Line price (£950 to £999 instead of £999) and the wrong C Line starting price (£1,399 instead of £1,449)."
+      },
+      "answer_usage": {
+        "input_tokens": 243,
+        "output_tokens": 1228,
+        "cost_usd": 0.00478725
+      },
+      "judge_usage": {
+        "input_tokens": 4505,
+        "output_tokens": 1991,
+        "cost_usd": 0.001446
+      }
+    }
+  ]
+}
